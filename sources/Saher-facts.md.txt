@@ -1,0 +1,31 @@
+# Saher Distributors Limited: facts (fictional)
+
+Source: ICAP Graded Assignment 1 brief, version 1.3, pages 5-7. All figures in Rs million.
+
+| Item | Fact |
+| --- | --- |
+| Company | Saher Distributors Limited, listed on the Pakistan Stock Exchange, head office in Karachi. Fictional. |
+| Financial year | Ends 30 June. Publishes quarterly reports under IAS 34. |
+| Presentation today | Expenses presented by function (cost of sales, distribution, administrative). |
+| Inside the function lines | Depreciation 280, amortisation 20, employee benefits 1,150, inventory write-downs 45 (Rs million). |
+| Cash flow statement today | Indirect method, starting from profit before taxation. Interest paid 395, interest received 135 and dividends received 40 are all shown under operating activities. Dividends paid 300 are under financing activities. |
+| Investor briefings | Saher reports EBITDA, which it calculates as its current operating profit (1,845) plus depreciation and amortisation (300) = 2,145. It also reports Adjusted profit after tax, which is profit for the year without the gain on disposal of vehicles, net of tax. |
+| Borrowing | Its term loan has a covenant: EBITDA must be at least 4 times finance costs. |
+
+## Statement of profit or loss for the year ended 30 June 2026, as presented today (IAS 1)
+
+| Line item | Rs million | What is inside it |
+| --- | --- | --- |
+| Revenue | 18,000 | Sales of packaged food and personal care products to retailers and wholesalers |
+| Cost of sales | (14,400) | Purchases, freight-in, warehouse costs, inventory write-downs of 45 |
+| Gross profit | 3,600 | |
+| Distribution costs | (1,350) | Delivery fleet, sales staff, depreciation of vehicles |
+| Administrative expenses | (620) | Head office staff, rent, IT, amortisation of software |
+| Other income | 310 | Profit on bank deposits and T-bills 140; dividends from listed shares 40; gain on disposal of delivery vehicles 30; scrap sales 100 |
+| Other expenses | (95) | Workers' Profit Participation Fund and Workers' Welfare Fund 70; exchange loss on amounts owed to a foreign supplier 25 |
+| Operating profit | 1,845 | Saher's own label today |
+| Finance costs | (410) | Interest on running finance and term loan 350; interest on lease liabilities 60 |
+| Share of profit of associate | 75 | Equity-accounted 30% holding in a logistics company |
+| Profit before taxation | 1,510 | |
+| Taxation | (450) | |
+| Profit for the year | 1,060 | |

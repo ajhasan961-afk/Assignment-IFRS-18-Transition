@@ -1,0 +1,9 @@
+# Sources
+
+| # | Title | Issuing body | Date | URL | Type |
+| --- | --- | --- | --- | --- | --- |
+| 1 | IFRS 18 Presentation and Disclosure in Financial Statements | IASB, IFRS Foundation | April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/ | Primary |
+| 2 | IFRS 18 supporting materials (project summary) | IFRS Foundation | [date on the document] | https://www.ifrs.org/supporting-implementation/supporting-materials-by-ifrs-standards/ifrs-18/ | Primary |
+| 3 | [S.R.O. number exactly as printed], Adoption of IFRS 18 and IFRS 19 | SECP | [date printed on the S.R.O.] | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ | Primary |
+| 4 | Reports of the Boards 2025, pp. 162-163 | ICAP | 2025 | [URL where you found it on icap.org.pk] | Primary |
+| 5 | Accounting Newsletter Q4 2025 | KPMG in Pakistan | Q4 2025 | https://assets.kpmg.com/content/dam/kpmg/pk/pdf/2026/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf | Secondary |
