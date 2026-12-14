@@ -12,13 +12,3 @@ These items are listed in the "Could not verify" section of `paper/ifrs18-paper.
 | 6 | Tax rate | The 25% rate was given for the assignment and has not been checked against Saher's tax position | Section 4.3: the 7.5 tax effect and Adjusted profit after tax of 1,037.5 | Saher's tax computation |
 | 7 | FY2027 figures | They do not exist yet | Section 4.2 uses FY2026 to illustrate the restated comparative | FY2027 accounts at the 30 June 2027 close |
 | 8 | Copy of the S.R.O. | It was read from the copy in `_private/`. SECP's website lists the same number and title, but SECP's PDF was not compared | Section 3 and the reference list | Download the PDF from SECP's page and compare |
-
-## Checks before submission (not in the paper)
-
-These three sources were read through a web-reading tool that returns a summary, not the pages themselves. Open each one and confirm the cited pages before submitting.
-
-| Source | Pages cited | Confirm |
-| --- | --- | --- |
-| ICAP, Annual Report 2025: Reports of the Boards | pp. 162–163 | The Accounting Standards Board's recommendation, Council approval in August 2025, and the recommendation to SECP |
-| IFRS Foundation, IFRS 18 Project Summary (April 2024) | pp. 2, 5, 14 | The reasons for IFRS 18 and the statement of cash flows changes |
-| KPMG in Pakistan, Accounting Newsletter Q4 2025 | p. 12 | The S.R.O. number, date and effective date |
