@@ -11,12 +11,12 @@ IFRS 18 replaces IAS 1 (IFRS 18.C8). It sets requirements for presentation and d
 
 - The first IFRS 18 year is the year ending **30 June 2028** (IFRS 18.C1; SECP, 2025, p. 1). The year ending **30 June 2027** is restated as the comparative (IFRS 18.C2–C3).
 - Operating profit falls from 1,845 to **1,665**. The 180 difference is bank and T-bill income (140) and dividends (40), which move to the investing category (IFRS 18.53(b)–(c), 70).
-- EBITDA on the IFRS 18 basis falls from 2,145 to **1,965** (IFRS 18.118(b)). Loan cover falls from 5.2 times to **4.8 times** against a 4 times minimum, if the covenant follows the published financial statements.
+- EBITDA on the IFRS 18 basis falls from 2,145 to **1,965** (IFRS 18.118(b)). Loan cover falls from 5.2 times to **4.8 times** against a 4 times minimum (judgement J6).
 - "Adjusted profit after tax" (1,037.5) becomes a management-defined performance measure (IFRS 18.117). It must be disclosed, with a reconciliation, in a single note (IFRS 18.122–123).
 
 **Decisions needed from the CFO**
 
-1. Approve the classification judgements J1–J6 (section 6).
+1. Approve the classification judgements J1–J7 (section 6).
 2. Approve EBITDA on the IFRS 18 basis (IFRS 18.118(b)) for investor briefings.
 3. Send the lender letter on the covenant definition by 31 January 2027 (recommendation 4).
 
@@ -34,7 +34,7 @@ Through Appendix D it also makes targeted amendments to IAS 7 (IFRS Foundation, 
 
 **Effective date.** IFRS 18 applies to annual reporting periods beginning on or after 1 January 2027. Earlier application is permitted, but must be disclosed (IFRS 18.C1).
 
-**Pakistan.** ICAP's Accounting Standards Board consulted stakeholders and recommended adoption from the IASB's effective date of 1 January 2027. ICAP's Council approved the recommendation in August 2025 and recommended the standard to SECP (ICAP, 2025, pp. 162–163). SECP then issued S.R.O. 2444(I)/2025, dated 12 December 2025. It amends S.R.O. 633(I)/2014 so that IAS 1 is replaced by IFRS 18 and IFRS 19, for annual reporting periods beginning on or after 1 January 2027 (SECP, 2025, p. 1). KPMG reports the same number, date and effective date (KPMG, 2025, p. 12). This paper cites the S.R.O. from the notification itself.
+**Pakistan.** ICAP's Accounting Standards Board consulted stakeholders and recommended adoption from the IASB's effective date of 1 January 2027. ICAP's Council approved the recommendation in August 2025 and recommended the standard to SECP (ICAP, 2025, pp. 162–163). SECP then issued S.R.O. 2444(I)/2025, dated 12 December 2025. It amends S.R.O. 633(I)/2014 so that IAS 1 is replaced by IFRS 18 and IFRS 19, for annual reporting periods beginning on or after 1 January 2027 (SECP, 2025, p. 1). This paper cites the S.R.O. from the notification itself.
 
 **Saher's first year: the rule applied.** Saher's year runs from 1 July to 30 June. The year ending 30 June 2027 begins on 1 July 2026, before the effective date. The first year that *begins* on or after 1 January 2027 is the year from 1 July 2027 to 30 June 2028. So:
 
@@ -43,7 +43,7 @@ Through Appendix D it also makes targeted amendments to IAS 7 (IFRS Foundation, 
 | First IFRS 18 annual period | Year ending 30 June 2028 | IFRS 18.C1; SECP, 2025, p. 1 |
 | Comparative period, restated | Year ending 30 June 2027 | IFRS 18.C2–C3 |
 
-**Transition.** IFRS 18 is applied retrospectively under IAS 8 (IFRS 18.C2). In the 2028 annual report, Saher must reconcile each line item of the 2027 statement of profit or loss: the restated IFRS 18 amounts against the amounts previously presented under IAS 1 (IFRS 18.C3). Saher reports quarterly under IAS 34. In its first IFRS 18 year, each interim report must present every heading it expects to use and the required subtotals (IFRS 18.C4). It must also reconcile each line item for the comparative quarter and the comparative cumulative period (IFRS 18.C5).
+**Transition.** IFRS 18 is applied retrospectively under IAS 8 (IFRS 18.C2). The 2028 annual report must reconcile each FY2027 line item between its IFRS 18 and IAS 1 amounts (IFRS 18.C3). Saher reports quarterly under IAS 34. In its first IFRS 18 year, each interim report must present every heading it expects to use and the required subtotals (IFRS 18.C4). It must also reconcile each line item for the comparative quarter and the comparative cumulative period (IFRS 18.C5).
 
 ## 4. The main changes, worked through Saher's figures
 
@@ -70,7 +70,7 @@ Every item of income and expense goes into one of five categories: operating, in
 | Dividends from listed shares | 40 | Investing | IFRS 18.53(c), B46(a), B47(b) |
 | Interest on running finance and term loan | (350) | Financing | IFRS 18.59(a), 60, B51(a), B52(a) |
 | Interest on lease liabilities | (60) | Financing | IFRS 18.59(b), 61, B53(c), B54(c) |
-| Taxation | (450) | Income taxes | IFRS 18.67 |
+| Taxation | (450) | Income taxes | IFRS 18.67 (judgement J7) |
 
 ### 4.2 Saher's profit or loss restated (year ended 30 June 2026, illustrative)
 
@@ -99,7 +99,7 @@ Every item of income and expense goes into one of five categories: operating, in
 | Taxation | (450) | (450) | Income taxes |
 | **Profit for the year** | **1,060** | **1,060** | |
 
-**What this means.** Operating profit loses 180 of investment income, and the associate's 75 moves above finance costs. This table becomes the FY2027 reconciliation that IFRS 18.C3 requires.
+**What this means.** Operating profit loses 180 of investment income, and the associate's 75 moves above finance costs.
 
 ### 4.3 Management-defined performance measures
 
@@ -190,24 +190,25 @@ The net change in cash is nil. Existing section totals are not in the facts (see
 
 The covenant still passes, but headroom falls by 180 from presentation alone. If the agreement fixes the standards at signing ("frozen"), 2,145 continues, but Saher must run a second calculation each year.
 
-**Investor briefings.** From the FY2028 first-quarter briefing, investors see operating profit of 1,665 (not 1,845), re-based EBITDA of 1,965, and Adjusted profit after tax of 1,037.5 with its reconciliation note (IFRS 18.122–123). Briefings that reuse the FY2027 IAS 1 figures would conflict with the restated comparatives (IFRS 18.C2), so analysts should be briefed first (recommendation 8).
+**Investor briefings.** From the FY2028 first-quarter briefing, investors see the IFRS 18 figures above, with the reconciliation note (IFRS 18.122–123). Briefings that reuse the FY2027 IAS 1 figures would conflict with the restated comparatives (IFRS 18.C2), so analysts should be briefed first (recommendation 8).
 
 ## 6. Judgements
 
 The standard does not decide these points outright; each was agreed before drafting.
 
-- **J1. WPPF and WWF are operating.** The income taxes category covers only IAS 12 tax (IFRS 18.67). IFRS 18 does not mention these Pakistani levies. They are charged on profit but are not treated as IAS 12 tax here, so they default to operating (IFRS 18.52).
+- **J1. WPPF and WWF are operating.** The income taxes category covers only IAS 12 tax (IFRS 18.67). IFRS 18 is silent on these Pakistani charges, which are not treated as IAS 12 tax here, so they default to operating (IFRS 18.52).
 - **J2. The exchange loss on the supplier payable is operating.** A trade payable does not involve only the raising of finance (IFRS 18.B53(a)). No interest is identified on it, so the loss follows the purchase into operating (IFRS 18.B65, B67).
 - **J3. T-bill income is investing:** under IFRS 18.53(b) and B39 if the T-bills are cash equivalents, or IFRS 18.53(c), B46(a) and B47(a) if not. Only the route is a judgement. Operating would need a main business activity of investing or customer financing (IFRS 18.56, 58, B31–B35), which Saher lacks.
 - **J4. Presentation choices.** Scrap sales stay in operating income (IFRS 18.52), not revenue. The vehicle gain is shown separately because Adjusted profit after tax excludes it. The 25% assignment rate is treated as the statutory rate (IFRS 18.B141(a)).
 - **J5. EBITDA label** (section 4.3).
 - **J6. Covenant basis** (section 5).
+- **J7. All taxation (450) is IAS 12 tax.** The income taxes category takes only IAS 12 tax (IFRS 18.67). ICAP treats final taxes, and minimum tax in part, as levies under IFRIC 21/IAS 37, not income tax (ICAP, 2024, pp. 5, 8). The facts show no such amounts. Any levy would move to operating (IFRS 18.52), lowering operating profit and profit before tax but not profit for the year.
 
 ## 7. Recommendations
 
 | # | Action | Owner | Timing |
 | --- | --- | --- | --- |
-| 1 | Approve a classification policy (Table 4.1 and judgements J1–J6) and map the chart of accounts to the five categories | Financial Controller; approved by the Audit Committee | By 31 March 2027 |
+| 1 | Approve a classification policy (Table 4.1 and judgements J1–J7) and map the chart of accounts to the five categories | Financial Controller; approved by the Audit Committee | By 31 March 2027 |
 | 2 | Capture FY2027 annual and quarterly figures on both bases, for the reconciliations required by IFRS 18.C3 and C5 | Financial Controller with the ERP team | Start January 2027; complete at the 30 June 2027 close |
 | 3 | Build the IFRS 18.83 note: allocate depreciation and employee benefits to function lines and draft the descriptions required by IFRS 18.82(b) | Head of Costing / FP&A | By 31 March 2027 |
 | 4 | Confirm the covenant's EBITDA and finance-cost definitions with the lender, and seek an amendment if the basis is "frozen" | CFO and Treasurer | Letter by 31 January 2027; agreed by 30 June 2027 |
@@ -222,8 +223,8 @@ The standard does not decide these points outright; each was agreed before draft
 - **Absolute cash-flow totals.** The facts give no section totals, so only the changes are shown (section 4.5).
 - **Allocation by function line.** How depreciation beyond vehicles, and employee benefits, are split across cost of sales, distribution and administrative expenses is not given.
 - **Loan agreement wording.** The EBITDA and finance-cost definitions, and the frozen-or-floating basis, have not been seen. Section 5 rests on assumption J6.
-- **Early application in Pakistan.** The S.R.O. does not say whether early application is allowed (SECP, 2025, p. 1).
 - **T-bill terms.** Whether they qualify as cash equivalents is not known.
+- **Tax split.** Whether any of the 450 is final tax (for example on the 40 of dividends) or minimum tax, which ICAP treats as levies (ICAP, 2024, pp. 5, 8), is not given. J7 assumes none.
 - **Tax rate.** The 25% rate was supplied with the assignment and not checked against Saher's tax position.
 - **FY2027 figures.** They do not exist yet. The restatement uses FY2026 as an illustration.
 - **Copy of the S.R.O.** It was read from the folder copy. SECP's website lists the same number and title, but its PDF was not compared.
@@ -235,5 +236,5 @@ The standard does not decide these points outright; each was agreed before draft
 | IFRS 18 *Presentation and Disclosure in Financial Statements*, including Appendix C and Appendix D amendments to IAS 7 | International Accounting Standards Board, IFRS Foundation | April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/ |
 | Project Summary: IFRS 18 *Presentation and Disclosure in Financial Statements* | IFRS Foundation | April 2024 | https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf |
 | S.R.O. 2444(I)/2025, Notification: adoption of IFRS 18 and IFRS 19 | Securities and Exchange Commission of Pakistan | 12 December 2025 | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ |
+| IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes | The Institute of Chartered Accountants of Pakistan | May 2024 | http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf |
 | Annual Report 2025: Reports of the Boards (Accounting Standards Board), pp. 162–163 | The Institute of Chartered Accountants of Pakistan | 2025 | https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf |
-| Accounting Newsletter Q4 2025 (secondary) | KPMG in Pakistan | Q4 2025 | https://assets.kpmg.com/content/dam/kpmg/pk/pdf/2026/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf |
