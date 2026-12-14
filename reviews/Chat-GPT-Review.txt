@@ -1,0 +1,265 @@
+Technical review of draft – IFRS 18 and Saher Distributors Limited
+Review date: 14 December 2026
+Document reviewed: ifrs18-paper.md
+Review scope: Technical accuracy, numerical accuracy, interpretation of IFRS requirements, citation verification, internal consistency and suitability as an advisory paper for the CFO.
+1. Overall assessment
+The draft is well structured, practically oriented and largely accurate in its numerical workings. It provides a useful explanation of IFRS 18 and translates the principal changes into financial and operational implications for Saher.
+
+However, certain technical interpretations, disclosure requirements, assumptions and recommendations require correction or further substantiation before the paper is finalised.
+
+Important scope limitation: Only the draft has been received as an accessible attachment. The separate assignment brief is not available. Consequently, I can independently review the draft and verify its external references, but cannot conclusively confirm whether it fulfils every requirement of the original brief or reproduces all the original case-study figures accurately.
+
+I have not rewritten or modified the draft.
+Severity criteria
+Severity	Basis of assessment
+High	Material technical error, compliance omission or potentially misleading financial conclusion.
+Medium	Incomplete explanation, questionable assumption, inaccurate citation or implementation weakness.
+Low	Terminology, presentation, clarity or minor referencing issue.
+
+2. Detailed findings
+A. High-severity findings
+Ref.	Problem	Evidence and implications	Suggested fix
+H01	Loan covenant impact is presented too definitively.	Sections 1 and 5 report a reduction in cover from 5.23× to 4.79×. IFRS 18 does not prescribe contractual EBITDA or require lenders to change covenant calculations. Even a floating accounting-standard definition does not necessarily produce the proposed EBITDA.	Describe 4.79× as a scenario rather than an established contractual outcome. Obtain the executed loan agreement, amendments and written lender confirmation.
+H02	Incomplete definition of public communications for MPM purposes.	Section 4.3 assumes that measures communicated to investors qualify as management-defined performance measures (MPMs). IFRS 18.B119 excludes oral communications, transcripts of oral communications and social media posts. The nature of Saher's investor briefings is not established.  IFRS Foundation+1	Establish whether the measures appear in written investor presentations, press releases, management commentary or other qualifying communications. Make the MPM conclusion conditional until confirmed.
+H03	Incomplete MPM disclosure requirements.	Section 4.3 provides a numerical reconciliation but does not adequately explain why management considers adjusted profit after tax useful or what aspect of performance it communicates. IFRS 18.123(a) specifically requires this explanation.  standards.xrb.govt.nz	Add the management rationale for excluding the vehicle disposal gain and explain the limitations of the adjusted measure.
+H04	Interim MPM reporting requirement omitted.	Section 3 discusses interim headings, subtotals and comparative reconciliations. However, amended IAS 34.16A(m) also requires MPM disclosures under IFRS 18.121–125 in interim financial statements.  standards.xrb.govt.nz+1	Explicitly include MPM disclosures in the September 2027 interim reporting checklist and all subsequent applicable interim reports.
+H05	Incomplete expense-by-nature disclosure requirements.	Section 4.4 omits IFRS 18.83(b)(ii), requiring identification of relevant line items outside the operating category. It also omits reversals of impairment losses and inventory write-downs.  standards.xrb.govt.nz	Expand the disclosure checklist to cover all five prescribed expense categories, applicable reversals and relevant non-operating line items.
+H06	Statutory tax-rate assumption is unsupported.	Section 4.3 and J4 treat the assignment's 25% rate as the statutory rate. IFRS 18.B141(a) refers to the statutory rate applicable to the underlying transaction. The supplied illustrative rate does not itself establish Saher's statutory tax treatment.  standards.xrb.govt.nz	Retain Rs 7.5 million as an illustrative tax effect, explicitly subject to the assignment assumption. Verify the tax basis of the vehicle disposal before presenting it as an actual IFRS-compliant calculation.
+H07	Pakistan adoption status omits an important regulatory restriction.	Section 3 correctly identifies S.R.O. 2444(I)/2025, but does not mention its proviso restricting IFRS 19 to qualifying unlisted subsidiaries without public accountability. The official notification expressly includes this restriction.  secp.gov.pk	Distinguish IFRS 18, which replaces IAS 1, from IFRS 19, which provides reduced disclosures for eligible subsidiaries. Establish Saher's applicable reporting framework.
+H08	New EBITDA definition may not capture only eligible amounts.	Section 4.3 adds back the entire Rs 300 million depreciation and amortisation. IFRS 18.118(b) concerns a subtotal derived from operating profit, so amounts added back must relate to the expenses included in that operating profit. The draft acknowledges that the complete depreciation allocation is unavailable.  standards.xrb.govt.nz	Confirm that the entire Rs 300 million has been charged to operating profit rather than capitalised or classified elsewhere. Confirm whether any IAS 36 impairment or reversal is included.
+
+The covenant conclusions in H01, the tax effect in H06 and the depreciation assumption in H08 affect the executive summary as well as the detailed workings. These should receive priority because the CFO may rely on the headline figures when communicating with lenders and investors.
+B. Medium-severity findings
+Ref.	Problem	Evidence and implications	Suggested fix
+M01	Incorrect explanation for splitting other expenses.	Section 4.4 states that both other income and other expenses contain items falling into different IFRS 18 categories. However, WPPF/WWF of Rs 70 million and the exchange loss of Rs 25 million are both classified as operating in sections 4.1 and 4.2.	Distinguish mandatory separation between categories from disaggregation within a category based on materiality and the nature of the expenses.
+M02	Overstatement that profit before tax cannot change.	Section 1 states that profit before tax remains Rs 1,510 million, whereas J7 acknowledges that identifying non-IAS 12 levies could change this subtotal.	Make the unchanged profit-before-tax conclusion conditional on J7. Distinguish it from the unchanged overall profit resulting from pure reclassification.
+M03	Latest development regarding non-income taxes is missing.	J7 refers to ICAP's 2024 guidance but not the IASB's December 2026 exposure draft on taxes that substitute for income taxes. The proposed amendments could change the presentation of qualifying tax charges. They are not yet effective requirements.  IFRS Foundation	Include a short regulatory-development note and recommend monitoring the outcome before Saher's first IFRS 18 financial statements.
+M04	Oversimplification of the mandatory subtotals.	Section 4.1 says three subtotals become mandatory. IFRS 18.69 specifies totals and subtotals; profit for the year is a total. Paragraph 73 provides an exception to the financing-and-income-taxes subtotal for certain entities.  standards.xrb.govt.nz	Identify the two newly defined subtotals and the required profit total. Briefly acknowledge the paragraph 73 exception while confirming it does not appear applicable to Saher.
+M05	Expense-by-nature requirements may exceed the amounts charged to profit or loss.	Section 4.4 and recommendation 3 focus on allocating expenses among functions. IFRS 18.B84 also addresses amounts included in the carrying value of assets and the related explanatory disclosure.  standards.xrb.govt.nz	Extend the data collection exercise to identify capitalised depreciation, employee benefits and other relevant costs, where applicable.
+M06	Cash-flow reconciliation is prematurely labelled as the starting point for working-capital adjustments.	Section 4.5 arrives at Rs 1,665 million but has not yet adjusted for depreciation, amortisation, the vehicle disposal gain and other applicable non-cash items.	Label Rs 1,665 million as the common operating-profit baseline before further adjustments. Show the known non-cash adjustments separately.
+M07	Covenant amendment recommendation does not follow logically from the identified risk.	Recommendation 4 proposes seeking an amendment if the covenant is frozen. A frozen definition may actually preserve Saher's existing headroom. A floating definition could create the greater adverse impact.	Seek an amendment or clarification where the contractual calculation creates unintended consequences, irrespective of whether the definition is frozen or floating.
+M08	Historical EBITDA and future EBITDA comparability is not fully addressed.	Sections 4.3 and 5 recommend adopting a revised EBITDA definition, but do not provide a complete reporting policy for historical figures or the discontinued measure.	Present a bridge between the old and new definitions and assess IFRS 18.124 requirements if an existing MPM is changed or discontinued.
+M09	Transition reconciliation scope is imprecise.	Section 3 refers to reconciling each FY2027 line item without specifying the statement. IFRS 18.C3 and C5 specifically require the relevant line-by-line profit-or-loss reconciliations.  standards.xrb.govt.nz+1	Clarify that these specific reconciliation requirements relate to the statement of profit or loss.
+M10	Interim transition implementation timing is potentially incomplete.	Recommendation 2 begins capturing dual-basis data in January 2027. The comparative financial year starts on 1 July 2026, including the September and December 2026 quarters.	Explicitly require retrospective mapping of July–December 2026 transactions and quarterly figures.
+M11	Incorrectly broad reference to additional EPS numerators.	Section 4.3 suggests any IFRS 18 total or subtotal can be used. IAS 33.73B restricts the eligible subtotals to those identified in IFRS 18.69, 86 and 118, or an MPM, and requires attribution to ordinary equity holders of the parent.  standards.xrb.govt.nz	Specify the permitted numerator categories and cite IAS 33.73B–73C in full.
+M12	The first investor briefing and the effective date need clearer distinction.	Section 5 says investors will see the new figures from FY2028's first-quarter briefing, whereas recommendation 8 proposes presenting them in September 2027 at the FY2027 results briefing.	Distinguish advance illustrative communication from the first formal IFRS 18 interim financial statements.
+M13	WPPF and WWF are combined without separate supporting analysis.	J1 classifies both charges as operating but provides no Pakistan-specific authority or separate examination of their underlying accounting nature.	Explain each charge separately and support the applicable recognition standard and non-IAS 12 conclusion with relevant local guidance.
+M14	Classification of bank deposits needs the same qualification as T-bills.	J3 examines whether T-bills are cash equivalents, but bank deposits may also fall outside that definition, depending on their terms.	Verify both classes against IAS 7.6–7. The investing-category conclusion is likely unchanged, but the applicable IFRS 18 classification paragraph may differ.
+M15	Scrap sales treatment is not sufficiently supported.	J4 concludes that scrap sales are not revenue, using IFRS 18.52. That paragraph establishes operating classification, not whether an item meets the definition of revenue.	Assess the nature of scrap sales under IFRS 15 and the relevant revenue definition before deciding the appropriate line-item presentation.
+M16	Agreed judgements are not evidenced.	Section 6 says each judgement was agreed before drafting, but section 1 seeks CFO approval for those judgements.	Identify who agreed the judgements, or describe them as proposed assumptions pending CFO approval.
+
+C. Low-severity findings
+Ref.	Problem	Evidence	Suggested fix
+L01	EBITDA may be an imprecise label.	Section 4.3 recommends EBITDA for a subtotal excluding investment income as well as financing costs.	Prefer the descriptive IFRS 18.118(b) subtotal name; use the abbreviation only if its definition is clear.
+L02	Internal table references are inconsistent.	The paper refers to Tables 4.1 and 4.2, although the tables themselves have not been formally numbered.	Add table numbers and descriptive captions.
+L03	IAS 33 reference is incomplete.	The notes-only requirement is cited to IAS 33.73C(a), which addresses equal prominence. The notes-only requirement is in paragraph 73C(c).	Cite IAS 33.73C(a) and (c), as appropriate.
+L04	Profit before tax reference is incomplete.	Section 4.2 cites IFRS 18.24 for the additional subtotal. Although relevant, paragraph 118(e) also expressly identifies profit before income taxes as a non-MPM subtotal.	Include paragraph 118(e) where discussing subtotal status.
+L05	The paper does not state its technical cut-off date.	Regulatory adoption is discussed, but there is no date indicating when the technical research was completed.	Add an as-at date for standards and regulatory verification.
+L06	FY2026 illustrative figures could be confused with actual transition comparatives.	The executive summary presents figures without expressly identifying them as FY2026 illustrations. Section 4 clarifies this later.	Identify the illustrative period in the executive summary.
+L07	Absence of facts is treated as evidence of nil amounts.	Sections 4.3 and 4.4 show nil IAS 36 impairments and nil non-controlling interests because none are mentioned in the facts.	Describe these as assumed nil for illustration, unless the original brief expressly confirms their absence.
+
+3. Independent verification of financial calculations
+I recalculated the principal figures using the data contained in the draft. The calculations are internally consistent, subject to the underlying assumptions.
+
+All monetary amounts are in Rs million.
+Particulars	Draft figure	Recalculated	Result
+Gross profit	3,600	3,600	Correct
+IAS 1 operating profit	1,845	1,845	Correct
+IFRS 18 operating profit	1,665	1,665	Correct
+Reduction in operating profit	180	180	Correct
+Total investing income	255	255	Correct
+Profit before financing and income taxes	1,920	1,920	Correct
+Financing expenses	410	410	Correct
+Profit before taxation	1,510	1,510	Correct
+Profit after taxation	1,060	1,060	Correct
+Existing EBITDA	2,145	2,145	Correct
+Proposed EBITDA	1,965	1,965	Correct
+Existing interest cover	5.23×	5.2317×	Correct
+Proposed interest cover	4.79×	4.7927×	Correct
+Minimum EBITDA required	1,640	1,640	Correct
+Existing covenant headroom	505	505	Correct
+Proposed covenant headroom	325	325	Correct
+Tax effect at 25%	7.5	7.5	Correct
+Adjusted profit after tax	1,037.5	1,037.5	Correct
+Change in operating cash flow	'+220	'+220	Correct
+Change in investing cash flow	'+175	'+175	Correct
+Change in financing cash flow	−395	−395	Correct
+Net change in cash flows	Nil	Nil	Correct
+
+The underlying workings appear in sections 4 and 5 of the draft. 
+ifrs18-paper.md
+ifrs18-paper.md
+
+Additional financial implications worth highlighting
+Operating profit
+IAS 1
+
+1,845
+
+IFRS 18
+
+1,665
+
+Reduction of 9.76%
+
+EBITDA
+Existing
+
+2,145
+
+Proposed
+
+1,965
+
+Reduction of 8.39%
+
+Loan covenant headroom
+Existing
+
+505
+
+Proposed
+
+325
+
+Reduction of 35.64%
+
+The 35.64% potential reduction in covenant headroom is particularly important from the CFO's perspective. It communicates the significance of the proposed reporting changes more effectively than the absolute reduction of Rs 180 million alone.
+4. Citation verification register
+I checked the cited references against publicly accessible publications of the IFRS Foundation, SECP, ICAP and the New Zealand External Reporting Board's equivalent IFRS standards.
+
+The full IFRS Foundation standard redirected to a subscription page. I therefore used the publicly accessible equivalent standard to cross-check paragraph numbering and substantive requirements.
+4.1 IFRS 18 paragraph references
+Citation in draft	Verification result	Review remarks
+IFRS 18.1, 4	Supported	Presentation and disclosure scope correctly described.
+IFRS 18.24	Supported	Additional line items and subtotals.
+IFRS 18.41–43	Supported	Aggregation, disaggregation and appropriate labelling.
+IFRS 18.47	Verified	Five profit-or-loss categories.
+IFRS 18.49	Verified	Assessment of specified main business activities.
+IFRS 18.52	Verified	Operating category as residual category.
+IFRS 18.53–54	Verified	Investing category requirements.
+IFRS 18.55(a)	Verified	Equity-accounted investments classified as investing.
+IFRS 18.56, 58	Verified	Classification of investment returns and applicable exceptions.
+IFRS 18.59–61	Verified	Financing liabilities and associated income and expenses.
+IFRS 18.67	Verified	IAS 12 income taxes and associated exchange differences.
+IFRS 18.69–72	Verified with qualification	Paragraph 73 exception should also be acknowledged.
+IFRS 18.82(a)–(b)	Verified	Cost-of-sales presentation and descriptions of expenses.
+IFRS 18.83	Partially applied	Requirements are correctly cited but incompletely explained.
+IFRS 18.117	Verified	MPM definition; application depends on the communication medium.
+IFRS 18.118(b)	Verified	Specified operating-profit subtotal excluded from MPM definition.
+IFRS 18.119–120	Verified	Rebuttable presumption concerning management's view.
+IFRS 18.122–123	Verified	Single-note and reconciliation requirements; draft omits some disclosures.
+IFRS 18.124	Verified	Changes to MPMs and comparative information.
+IFRS 18.B25–B26	Verified	Appropriate use of the label 'other'.
+IFRS 18.B30–B41	Supported	Assessment of specified main business activities.
+IFRS 18.B42	Verified	Operating category includes non-recurring items.
+IFRS 18.B43(a)	Verified	Equity-accounted associates and joint ventures.
+IFRS 18.B46(a), B47(a)–(b)	Verified	Returns from debt and equity investments.
+IFRS 18.B48(a), B49(a), (c), (e)	Verified	Operating assets, revenue, depreciation and disposal gains.
+IFRS 18.B51(a), B52(a)	Verified	Borrowings and related interest expenses.
+IFRS 18.B53(a), (c), B54(c)	Verified	Trade payables, lease liabilities and lease interest.
+IFRS 18.B65, B67	Supported	Foreign exchange classification; appropriate for an ordinary trade payable.
+IFRS 18.B84	Verified	Expense information and related asset capitalisation considerations.
+IFRS 18.B141(a)	Verified	Applicable statutory tax-rate method, subject to verification of the rate.
+IFRS 18.C1	Verified in substance	Mandatory application from 1 January 2027 and permitted early application.
+IFRS 18.C2–C3	Verified	Retrospective application and comparative reconciliation.
+IFRS 18.C4–C5	Verified	Interim transition requirements.
+IFRS 18.C8	Verified	Supersession of IAS 1.
+
+Verification sources: IFRS 18 – IFRS Foundation and Full equivalent standard – External Reporting Board. 
+
+standards.xrb.govt.nz+5
+
+4.2 Consequential amendments to other standards
+Citation	Status	Remarks
+IAS 7.18(b), 20	Supported	Operating profit becomes the indirect-method starting point.
+IAS 7.20(c)	Supported	Adjustment for items whose cash effects belong to investing or financing activities.
+IAS 7.33A	Supported	Dividends paid classified as financing.
+IAS 7.34A	Supported	Interest and dividend classification for entities such as Saher.
+IAS 7.34B–34D	Supported in substance	Special requirements for entities with specified main business activities.
+IAS 33.73B	Verified	Draft's description is broader than the actual requirements.
+IAS 33.73C(a)	Verified	Equal prominence requirement.
+IAS 33.73C(c)	Additional citation needed	Additional per-share information is restricted to notes.
+IAS 34.16A(m)	Missing citation	Interim MPM disclosures should be added.
+
+The IAS 7 changes were corroborated against the IFRS Foundation project summary and accessible consequential-amendment material. Full independent paragraph-by-paragraph verification of every IAS 7 subparagraph was limited by access to the amended standard text. 
+
+IFRS Foundation+3
+
+4.3 Verification of external publications
+IFRS Foundation – Project Summary, April 2024
+
+Verified – cited pages correct
+
+Pages 2, 5 and 14 substantiate the draft's explanation of the purpose, defined subtotals and consequential amendments.
+
+Original publication (PDF)
+
+
+
+ICAP – Annual Report 2025
+
+Verified – pages 162–163 correct
+
+The report confirms stakeholder consultations, the recommended effective date and ICAP Council approval in August 2025.
+
+Original ICAP report
+
+
+
+SECP – S.R.O. 2444(I)/2025
+
+Verified – qualification omitted in draft
+
+The official notification confirms its date of 12 December 2025, the notification being amended and the effective date. The IFRS 19 eligibility proviso needs to be acknowledged.
+
+Official SECP notification
+
+
+
+ICAP – IAS 12 Application Guidance, May 2024
+
+Verified – pages 5 and 8 correct
+
+The cited pages substantiate the accounting distinction between income taxes and levies. Page 9, section E2, also provides useful guidance concerning WPPF and WWF calculations.
+
+Original ICAP guidance (PDF)
+
+
+
+All four external publications were located, and their substantive contents support the relevant portions of the draft, subject to the qualifications identified above. 
+
+IFRS Foundation+4
+
+5. Summary of review findings
+Total findings31
+
+High8
+
+Medium16
+
+Low7
+
+
+
+
+
+
+Severity reflects the potential implications for the technical paper and management decisions, rather than actual financial misstatements in Saher's accounts.
+6. Final evaluation
+Review area	Assessment
+Numerical accuracy	Very good
+Understanding of IFRS 18	Good
+Classification of income and expenses	Good
+Completeness of disclosure requirements	Needs improvement
+Application to Pakistan	Good, subject to qualifications
+Citation authenticity and relevance	Good
+Treatment of assumptions	Needs improvement
+Loan covenant analysis	Needs further substantiation
+Practical recommendations	Good
+Compliance with original assignment brief	Not verifiable – brief unavailable
+Readiness for final submission	Revision required
+
+Conclusion: The draft does not require wholesale rewriting. Its structure, principal classifications and numerical calculations are sound. Targeted technical corrections, more careful treatment of assumptions and completion of the disclosure requirements should substantially improve its reliability.
+
+Please attach the original assignment brief to enable a final requirement-by-requirement compliance review, including identification of any omitted deliverables, unsupported case-study assumptions or deviations from the prescribed scope.
