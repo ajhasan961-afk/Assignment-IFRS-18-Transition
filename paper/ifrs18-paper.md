@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer
 **Subject:** What IFRS 18 changes, and what it means for Saher
-**Figures:** Rs million. Saher is a fictional company; all its figures come from the assignment facts.
+**Figures:** Rs million. Saher is a fictional company; all its figures come from the assignment.
 **Citations:** standards by paragraph, e.g. (IFRS 18.69), (IAS 7.34A); other sources as (Body, year, p. x). See the reference list.
 
 ## 1. Summary
@@ -22,7 +22,7 @@ Stakeholders told the IASB that statements of profit or loss vary in structure a
 2. disclosure of management-defined performance measures (IFRS 18.117–123);
 3. stronger rules on aggregating and disaggregating information (IFRS 18.41–43).
 
-Through Appendix D it also makes targeted amendments to IAS 7, chiefly to IAS 7.18, 20, 33A and 34A–34D (IFRS Foundation, 2024, p. 14).
+Through Appendix D it also makes targeted amendments to IAS 7 (IFRS Foundation, 2024, p. 14), chiefly to the indirect-method starting point and the classification of interest and dividends (IAS 7.18, 20, 33A, 34A–34D).
 
 ## 3. When it applies, transition and status in Pakistan
 
@@ -90,7 +90,7 @@ Every item of income and expense goes into one of five categories: operating, in
 | Interest on borrowings | (in finance costs) | (350) | Financing |
 | Interest on lease liabilities | (in finance costs) | (60) | Financing |
 | Finance costs | (410) | – | Split above |
-| **Profit before taxation** | **1,510** | **1,510** | |
+| **Profit before taxation** | **1,510** | **1,510** | Additional subtotal (IFRS 18.24) |
 | Taxation | (450) | (450) | Income taxes |
 | **Profit for the year** | **1,060** | **1,060** | |
 
@@ -106,7 +106,7 @@ A management-defined performance measure is a subtotal of income and expenses th
 
 The note must also state that such measures are not necessarily comparable with similarly labelled measures of other entities (IFRS 18.122–123).
 
-**EBITDA.** Saher's current EBITDA (2,145) is built on its old operating profit, so it includes 180 of investment income. If kept, it would be a management-defined performance measure (IFRS 18.117). On your instruction, the paper re-bases EBITDA to the IFRS 18 subtotal "operating profit before depreciation, amortisation and impairments within the scope of IAS 36". That subtotal is listed in IFRS 18.118(b), so it is not a management-defined performance measure and needs no reconciliation note.
+**EBITDA.** Saher's current EBITDA (2,145) is built on its old operating profit, so it includes 180 of investment income. If kept, it would be a management-defined performance measure (IFRS 18.117). This paper re-bases EBITDA to the IFRS 18 subtotal "operating profit before depreciation, amortisation and impairments within the scope of IAS 36". That subtotal is listed in IFRS 18.118(b), so it is not a management-defined performance measure and needs no reconciliation note.
 
 | | Current | IFRS 18 basis |
 | --- | --- | --- |
@@ -117,7 +117,7 @@ The note must also state that such measures are not necessarily comparable with 
 
 The inventory write-down (45) is an IAS 2 item, not an IAS 36 impairment, so it is not added back. IFRS 18 itself treats the two as separate totals (IFRS 18.83(a)(iv)–(v)). The label must faithfully represent what the subtotal contains (IFRS 18.43). I recommend "Operating profit before depreciation and amortisation (EBITDA)" (judgement J5).
 
-**Adjusted profit after tax.** This is a subtotal of income and expenses used with investors, and no IFRS 18.118 exception applies, so it is a management-defined performance measure. Applying the 25% tax rate you gave, at the statutory rate (IFRS 18.B141(a)):
+**Adjusted profit after tax.** This is a subtotal of income and expenses used with investors, and no IFRS 18.118 exception applies, so it is a management-defined performance measure. The tax effect uses the 25% rate supplied with the assignment, treated as the statutory rate (IFRS 18.B141(a); judgement J4):
 
 | Reconciliation | Rs m |
 | --- | --- |
@@ -199,12 +199,12 @@ Briefings that reuse the FY2027 IAS 1 figures would conflict with the restated c
 
 ## 6. Judgements
 
-The standard does not decide these points outright; each was confirmed with you where the brief required it.
+The standard does not decide these points outright; each was agreed before drafting.
 
 - **J1. WPPF and WWF are operating.** The income taxes category covers only IAS 12 tax (IFRS 18.67). IFRS 18 does not mention these Pakistani levies. They are charged on profit but are not treated as IAS 12 tax here, so they default to operating (IFRS 18.52).
 - **J2. The exchange loss on the supplier payable is operating.** A trade payable does not involve only the raising of finance (IFRS 18.B53(a)). No interest is identified on it, so the loss follows the purchase into operating (IFRS 18.B65, B67).
 - **J3. T-bill income is investing.** If the T-bills are cash equivalents, their income is investing under IFRS 18.53(b) and B39. If they are not, it is investing as income from debt investments under IFRS 18.53(c), B46(a) and B47(a). Only the route is a judgement, not the outcome. Operating would apply only if investing in financial assets, or financing customers, were a main business activity (IFRS 18.56, 58, B31–B35), and neither is.
-- **J4. Presentation choices.** Scrap sales stay in operating income (IFRS 18.52), not revenue. The vehicle gain is shown separately because Adjusted profit after tax excludes it.
+- **J4. Presentation choices.** Scrap sales stay in operating income (IFRS 18.52), not revenue. The vehicle gain is shown separately because Adjusted profit after tax excludes it. The 25% assignment rate is treated as the statutory rate (IFRS 18.B141(a)).
 - **J5. EBITDA label** (section 4.3).
 - **J6. Covenant basis** (section 5).
 
@@ -229,7 +229,7 @@ The standard does not decide these points outright; each was confirmed with you 
 - **Loan agreement wording.** The EBITDA and finance-cost definitions, and the frozen-or-floating basis, have not been seen. Section 5 rests on assumption J6.
 - **Early application in Pakistan.** The S.R.O. does not say whether early application is allowed (SECP, 2025, p. 1).
 - **T-bill terms.** Whether they qualify as cash equivalents is not known.
-- **Tax rate.** The 25% rate was given by you and not checked against Saher's tax position.
+- **Tax rate.** The 25% rate was supplied with the assignment and not checked against Saher's tax position.
 - **FY2027 figures.** They do not exist yet. The restatement uses FY2026 as an illustration.
 - **Copy of the S.R.O.** It was read from the folder copy. SECP's website lists the same number and title, but its PDF was not compared.
 
