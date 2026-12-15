@@ -4,7 +4,7 @@
 **Purpose:** step-by-step instructions for producing the first IFRS 18 financial statements and the restated comparative year
 **Figures:** Rs million. Saher is a fictional company; all its figures come from the assignment. FY2027 figures do not exist yet, so FY2026 figures illustrate every worked step, as in the CFO paper (`paper/ifrs18-paper.md`).
 **Position at:** 15 December 2026.
-**Citations:** standards by paragraph, e.g. (IFRS 18.69), (IAS 7.34A); other sources as (Body, year, p. x). See the reference list.
+**Citations:** standards by paragraph, e.g. (IFRS 18.69), (IAS 7.34A); other sources as (Body, year, p. x). All cited paragraphs were checked against IFRS 18 (April 2024) and its amendments. See the reference list.
 
 ## How to use this manual
 
@@ -36,7 +36,7 @@ Do not change any classification, figure or label without the CFO's written appr
 
 ## What changes, and what does not
 
-IFRS 18 replaces IAS 1 (IFRS 18.C8). It changes presentation and disclosure only; recognition and measurement stay with the other Standards (IFRS 18.1, 4). So Saher's profit for the year (1,060) does not change. Profit before tax (1,510) changes only if some of the tax charge proves to be a levy, which would move to the operating category (judgement J7; IFRS 18.52, 67).
+IFRS 18 replaces IAS 1 (IFRS 18.C8). It changes presentation and disclosure only; recognition and measurement stay with the other Standards (IFRS 18.1, 4). So profit for the year (1,060) does not change, and profit before tax (1,510) changes only if some tax proves to be a levy, which would be operating (J7; IFRS 18.52, 67).
 
 **Table 3: what changes for the finance team**
 
@@ -53,7 +53,7 @@ IFRS 18 replaces IAS 1 (IFRS 18.C8). It changes presentation and disclosure only
 
 ## Transition timetable
 
-**The rule.** IFRS 18 applies to annual reporting periods beginning on or after 1 January 2027 (IFRS 18.C1; SECP, 2025, p. 1). Saher's year runs from 1 July to 30 June. The year ending 30 June 2027 begins on 1 July 2026, before the effective date. The first year that begins on or after 1 January 2027 runs from 1 July 2027 to 30 June 2028. So:
+**The rule.** IFRS 18 applies to annual reporting periods beginning on or after 1 January 2027 (IFRS 18.C1; SECP, 2025, p. 1). Saher's year runs from 1 July. The year ending 30 June 2027 begins on 1 July 2026, before the effective date, so the first year beginning on or after 1 January 2027 runs from 1 July 2027 to 30 June 2028:
 
 - **First IFRS 18 annual period:** the year ending 30 June 2028 (FY2028) (IFRS 18.C1; SECP, 2025, p. 1).
 - **Restated comparative year:** the year ending 30 June 2027 (FY2027) (IFRS 18.C2–C3).
@@ -276,9 +276,9 @@ Workings: 1,965 ÷ 410 = 4.79; minimum EBITDA is 4 × 410 = 1,640; headroom is 1
 
 **Owner:** Financial Controller; CFO reviews. **By when:** draft for the auditor dry run in August 2027 (Step 14); final in the FY2028 annual report, per Saher's reporting calendar.
 
-The worked figures use FY2026. Repeat every calculation with the FY2027 figures from Step 3.
+Worked figures use FY2026; repeat each calculation with FY2027 actuals from Step 3 (Table 2).
 
-**5.1 Apply IFRS 18 retrospectively.** The FY2027 comparatives are presented as if IFRS 18 had always applied (IFRS 18.C2). Saher need not present the quantitative information in paragraph 28(f) of IAS 8 (IFRS 18.C2).
+**5.1 Apply IFRS 18 retrospectively.** Present FY2027 as if IFRS 18 had always applied, without the quantitative information in IAS 8.28(f) (IFRS 18.C2).
 
 **5.2 Split the mixed lines** using Table 11:
 
@@ -300,9 +300,9 @@ The worked figures use FY2026. Repeat every calculation with the FY2027 figures 
 
 These three subtotals are required: operating profit, profit before financing and income taxes, and profit for the year (IFRS 18.69–72). The paragraph 73 exception does not apply, because Saher does not provide financing to customers (IFRS 18.73). Profit before taxation is kept as an additional subtotal (IFRS 18.24, 118(e)).
 
-**5.4 Check the bridge.** IAS 1 operating profit 1,845 − bank and T-bill income 140 − dividends 40 = 1,665. If the FY2027 bridge needs any other item, an account is mapped wrongly.
+**5.4 Check the bridge.** IAS 1 operating profit 1,845 − bank and T-bill income 140 − dividends 40 = 1,665. Any other bridging item means an account is mapped wrongly.
 
-**5.5 Check the bottom line.** Profit for the year must agree on both bases (1,060), and so must profit before tax (1,510), unless some tax is a levy (J7). If FY2027 contains final or minimum tax treated as a levy (ICAP, 2024, pp. 5, 8), stop and refer it to the CFO: it would move to operating (IFRS 18.52).
+**5.5 Check the bottom line.** Profit for the year (1,060) and profit before tax (1,510) must agree on both bases, unless some tax is a levy (J7). If FY2027 contains final or minimum tax treated as a levy (ICAP, 2024, pp. 5, 8), stop and refer it to the CFO: it would move to operating (IFRS 18.52).
 
 **Table 14: restated statement of profit or loss (year ended 30 June 2026, illustrative)**
 
@@ -552,7 +552,7 @@ Remove the old adjustments for finance costs, investment income and the associat
 | Dividends paid | (300) | IAS 7.33A |
 | Other financing flows | not in facts | |
 
-**12.4 Check.** The moved amounts add to nil (+220 + 175 − 395), so the net change in cash is unchanged. Obtain the FY2027 section totals and show them on both bases in the dry-run file.
+**12.4 Check.** The moved amounts add to nil (+220 + 175 − 395), so the net change in cash is unchanged. Show FY2027 section totals on both bases in the dry-run file.
 
 **12.5 Restate the FY2027 cash flow statement.** Present the comparative on the new basis. **Judgement:** IAS 7.64 sets no separate transition rule; restating is consistent with IFRS 18.C2.
 
@@ -564,7 +564,7 @@ Remove the old adjustments for finance costs, investment income and the associat
 
 **Owner:** Financial Controller; CFO reviews; Board approves. **By when:** first report for the quarter ending 30 September 2027; issue dates per Saher's reporting calendar.
 
-**13.1 Statements.** The interim report includes, at a minimum, a condensed statement of financial performance (IAS 34.8). Condensed statements include at least each heading and subtotal in the most recent annual financial statements, and apply IFRS 18.41–45 (IAS 34.10).
+**13.1 Statements.** IFRS 18 applies to condensed interim statements only through paragraphs 41–45 and 117–125 (IFRS 18.5); the rest comes from IAS 34. The interim report includes, at a minimum, a condensed statement of financial performance (IAS 34.8). Condensed statements include at least each heading and subtotal in the most recent annual financial statements, and apply IFRS 18.41–45 (IAS 34.10).
 
 **13.2 First-year override.** The most recent annual statements (FY2027) are under IAS 1. So, in FY2028, each condensed interim report presents each heading Saher expects to use under IFRS 18 and the subtotals required by IFRS 18.69–74, despite IAS 34.10 (IFRS 18.C4). For Saher these are the headings and subtotals in Table 14.
 
@@ -645,7 +645,7 @@ If Adjusted profit after tax appears in written investor material, each interim 
 
 **13.4 MPM disclosures.** If Adjusted profit after tax is used in written investor material for an interim period, include the MPM disclosures in that interim report (IAS 34.16A(m)). A subtotal used only for interim periods is an MPM only in the interim statements (IFRS 18.B119). IAS 34.16A(m) refers to IFRS 18.121–125; this covers the note contents in IFRS 18.122–123 used in Step 10 and the change rules in IFRS 18.124.
 
-**13.5 From FY2029.** Once the first IFRS 18 annual statements (FY2028) are issued, the override ends and IAS 34.10 applies again (IFRS 18.C4). The IAS 34 amendments apply with IFRS 18, and IFRS 18.C4–C6 apply in the first year's interim statements (IAS 34.61).
+**13.5 From FY2029.** Once the FY2028 annual statements are issued, the override ends and IAS 34.10 applies again (IFRS 18.C4). IFRS 18.C4–C6 apply only in the first year's interim statements (IAS 34.61).
 
 **Control:** K4 for each reconciliation. **Output:** three FY2028 quarterly reports, each with the reconciliations in Table 22.
 
@@ -747,6 +747,9 @@ If Adjusted profit after tax appears in written investor material, each interim 
 | Retrospective application | Applying a new requirement as if it had always applied, restating comparatives (IFRS 18.C2) |
 | S.R.O.; SECP | Statutory Regulatory Order; Securities and Exchange Commission of Pakistan, here S.R.O. 2444(I)/2025 |
 | Statement of financial performance | The statement(s) of profit or loss and comprehensive income (IAS 34.8) |
+| Proxy | A figure that stands in for one not yet available, here equal quarters of FY2026 (Table 2) |
+| Test period | The period over which the loan agreement measures the covenant (Step 4) |
+| Tie-out; trace sheet | A signed check that two sets of figures agree; a list showing where each reported figure came from (K3, K9) |
 | Trial balance | A list of every ledger account balance at a date |
 | WPPF / WWF; T-bills | Workers' Profit Participation Fund and Workers' Welfare Fund; Government of Pakistan Treasury bills |
 | Year to date (cumulative period) | From the start of the financial year to the end of the quarter (IAS 34.20(b)) |
@@ -764,7 +767,7 @@ If Adjusted profit after tax appears in written investor material, each interim 
 - **Deposit and T-bill terms.** Whether they qualify as cash equivalents is not known (J3); the category is investing either way.
 - **Form of investor briefings.** Whether EBITDA and Adjusted profit after tax appear in written material (IFRS 18.B119) is not given.
 - **Tax split and rate.** Whether any of the 450 is final or minimum tax (ICAP, 2024, pp. 5, 8) is not given, and the 25% rate is not checked against Saher's tax position.
-- **IAS 8.28 list.** The folder's IFRS 18 copy shows only the opening words of IAS 8.28, so Step 11.3 does not list the other IAS 8.28 disclosures.
+- **IAS 8.28 list.** The folder's IFRS 18 copy prints only the opening words of IAS 8.28 followed by "…", so Step 11.3 does not list the other IAS 8.28 disclosures. A copy of IAS 8 would close this.
 - **Copy of the S.R.O.** Read from the folder copy; not compared with SECP's PDF.
 
 ## References
