@@ -20,7 +20,7 @@ The outputs were produced in that order; the manual agrees with the final paper,
 | --- | --- |
 | `paper/` | Final paper (.md and .docx) and `could-not-verify.md`, the items that could not be checked against a source |
 | `manual/` | Final manual (.md and .docx) and `manual-brief.txt`, the four-part brief for the manual |
-| `deck/` | Final deck `ifrs18-audit-committee.pptx`; `ifrs18-audit-committee-deck.pptx` (earlier 17-slide version, superseded); `build-deck.js`, the script that generates the deck |
+| `deck/` | Final deck `ifrs18-audit-committee.pptx` and `build-deck.js`, the script that generates it |
 | `briefs/` | `deck-brief.md`, the four-part brief for the deck |
 | `reviews/` | Independent ChatGPT reviews of the paper (`Chat-GPT-Review.txt`) and the manual (`Chat-GPT-Manual-Review.txt`) |
 | `sources/` | Saher's case facts and the list of sources used |

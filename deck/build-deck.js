@@ -389,7 +389,7 @@ The covenant passes in A and B on FY2026 figures. The weakening in A is presenta
   cond(s, 0.5, 2.6, 6.0, "an MPM only if used in written public communications (IFRS 18.B119)");
   s.addTable(mrows, { x: 0.5, y: 2.95, w: 6.0, colW: [4.6, 1.4], fontSize: 12.5, color: HEX.dk1, rowH: 0.38, border: BRD, valign: "middle", margin: [0, 0.08, 0, 0.08], objectName: "MPM reconciliation" });
   card(s, 0.5, 5.4, 6.0, 1.12, C.background2, "MPM open points");
-  s.addText([{ text: "Open: ", options: { bold: true, color: C.accent3 } }, { text: "whether the measure appears in written material is not confirmed; the 25% rate is not checked. EBITDA on the 118(b) basis needs no MPM note. If an MPM is used, its disclosures also go in the quarterly reports (IAS 34.16A(m)).", options: { color: C.text1 } }],
+  s.addText([{ text: "Open: ", options: { bold: true, color: C.accent3 } }, { text: "whether the measure appears in written material is not confirmed; 25% is an illustrative statutory rate assumed for this assignment (the facts give no tax rate). EBITDA on the 118(b) basis needs no MPM note. If an MPM is used, its disclosures also go in the quarterly reports (IAS 34.16A(m)).", options: { color: C.text1 } }],
     { x: 0.65, y: 5.45, w: 5.7, h: 1.02, fontSize: 12, valign: "middle", margin: 0, isTextBox: true });
   // right: nature
   s.addText("Nature-of-expense note (expenses stay by function)", { x: 6.85, y: 1.42, w: 6, h: 0.35, fontSize: 15, bold: true, color: C.accent1, margin: 0, isTextBox: true });
@@ -409,7 +409,7 @@ The covenant passes in A and B on FY2026 figures. The weakening in A is presenta
     { x: 7.0, y: 5.45, w: 5.7, h: 1.02, fontSize: 12, valign: "middle", margin: 0, isTextBox: true });
   src(s, [{ t: "IFRS 18.41–42, 69(c), 82(b), 83, 117–123, B25–B26, B84(b), B119, B141(a)", u: "ifrs18" }, { t: "IAS 34.16A(m)", u: "ifrs18" }, "figures: CFO paper, sections 4.3–4.4; manual, Tables 16, 19"]);
   s.addNotes(
-`[1:00] Two new notes. On the left: if Adjusted profit after tax is used in written investor material, it becomes a management-defined performance measure and needs one note: why it is useful, how it is calculated, a reconciliation with tax and non-controlling-interest effects, the tax method, and a statement that such measures may not be comparable. On FY2026 figures that gives 1,037.5, using an illustrative 25% tax rate. We still need to confirm whether the measure is used in writing, and the actual rate. Re-based EBITDA is a listed subtotal, so it needs no such note.
+`[1:00] Two new notes. On the left: if Adjusted profit after tax is used in written investor material, it becomes a management-defined performance measure and needs one note: why it is useful, how it is calculated, a reconciliation with tax and non-controlling-interest effects, the tax method, and a statement that such measures may not be comparable. On FY2026 figures that gives 1,037.5, using 25%, an illustrative statutory rate assumed for this assignment; the facts give no tax rate. We still need to confirm whether the measure is used in writing, and the actual rate. Re-based EBITDA is a listed subtotal, so it needs no such note.
 
 On the right: we keep presenting expenses by function, but must disclose the nature of expenses by line item. We know where amortisation and inventory write-downs sit, but not the split of depreciation or of employee benefits of 1,150. Costing will provide it by 31 March 2027.`);
 }
@@ -651,7 +651,7 @@ Discussion and questions.`);
   ], { x: 0.75, y: 2.15, w: 5.15, h: 4.2, fontSize: 16, color: C.background1, valign: "top", margin: 0, paraSpaceAfter: 8, isTextBox: true });
   const items = [
     ["Loan agreement wording", "definitions; floating or frozen (J6)"],
-    ["Tax split and rate", "any final or minimum tax (J7); the 25% rate"],
+    ["Tax split and rate", "any final or minimum tax (J7); 25% is an illustrative statutory rate assumed for this assignment; the facts give no tax rate"],
     ["Deposit and T-bill terms", "cash equivalents or not (route of J3 only)"],
     ["Form of investor briefings", "written or oral: decides whether an MPM note is needed (IFRS 18.B119)"],
     ["Cash-flow totals; function split", "not in the facts; only changes and known allocations shown"],
@@ -706,7 +706,7 @@ pres.addSection({ title: "Appendix" });
     ["J1", "WPPF and WWF (70) are operating: IFRS 18 is silent on these charges; not being IAS 12 tax, they default to operating", "IFRS 18.52, 67; ICAP, 2024, p. 9"],
     ["J2", "Exchange loss on the supplier payable (25) is operating: it follows the purchase", "IFRS 18.B53(a), B65, B67"],
     ["J3", "Bank deposit and T-bill income (140) is investing either way; only the route depends on cash-equivalent status", "IFRS 18.53(b), B39 or 53(c), B46(a), B47(a)"],
-    ["J4", "Scrap sales stay outside revenue and are operating either way (IFRS 15 status not assessed); vehicle gain shown separately; 25% used as an illustrative statutory rate", "IFRS 18.52, B141(a)"],
+    ["J4", "Scrap sales stay outside revenue and are operating either way (IFRS 15 status not assessed); vehicle gain shown separately; 25% is an illustrative statutory rate assumed for this assignment; the facts give no tax rate", "IFRS 18.52, B141(a)"],
     ["J5", "EBITDA label: \"Operating profit before depreciation and amortisation (EBITDA)\"", "IFRS 18.43, 118(b)"],
     ["J6", "Covenant follows published accounts (floating), with finance costs of 410 including lease interest", "Loan agreement not seen"],
     ["J7", "All taxation (450) is IAS 12 tax; any levy would move to operating. IASB exposure draft to be monitored", "IFRS 18.52, 67; ICAP, 2024, pp. 5, 8; IASB, 2026, pp. 9, 11"],

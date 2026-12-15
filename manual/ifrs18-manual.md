@@ -182,7 +182,7 @@ If an account fits none of the questions clearly, or the answer depends on facts
 | J1 | WPPF and WWF (70) are operating. IFRS 18 is silent on these Pakistani charges; not being IAS 12 tax, they default to operating | IFRS 18.52, 67; ICAP's 2024 guidance does not classify them (ICAP, 2024, p. 9) |
 | J2 | The exchange loss on the supplier payable (25) is operating. A trade payable does not involve only raising finance and carries no identified interest, so the loss follows the purchase into operating | IFRS 18.B53(a), B65, B67 |
 | J3 | Bank deposit and T-bill income (140) is investing. Only the route is a judgement | IFRS 18.53(b), B39 if cash equivalents; IFRS 18.53(c), B46(a), B47(a) if not |
-| J4 | Scrap sales (100) stay outside revenue and are operating either way. The vehicle gain (30) is shown separately because Adjusted profit after tax excludes it. The 25% assignment rate is an illustrative statutory rate | IFRS 18.52, B141(a) |
+| J4 | Scrap sales (100) stay outside revenue and are operating either way. The vehicle gain (30) is shown separately because Adjusted profit after tax excludes it. The 25% is an illustrative statutory rate assumed for this assignment; the facts give no tax rate | IFRS 18.52, B141(a) |
 | J5 | EBITDA label: "Operating profit before depreciation and amortisation (EBITDA)" | IFRS 18.43, 118(b) |
 | J6 | The covenant follows the published accounts ("floating"), with finance costs of 410 including lease interest | Loan agreement not seen |
 | J7 | All taxation (450) is IAS 12 tax. ICAP treats final taxes, and minimum tax in part, as levies, not income tax; any levy would move to operating, lowering operating profit and profit before tax but not profit for the year. An IASB exposure draft would put taxes imposed as a direct substitute for income taxes in the income taxes category; it is not yet a requirement, so monitor it | IFRS 18.52, 67; ICAP, 2024, pp. 5, 8; proposed IFRS 18.67A, B59A (IASB, 2026, pp. 9, 11) |
@@ -464,7 +464,7 @@ An MPM is a subtotal of income and expenses, used in public communications outsi
    - describes the aspect of performance the measure shows and why it is useful, and how it is calculated (IFRS 18.123(a)–(b));
    - reconciles it to profit for the year (IFRS 18.69(c)), the most directly comparable subtotal (IFRS 18.123(c));
    - gives the tax and non-controlling-interest effect of each reconciling item (IFRS 18.123(d)) and describes how the tax effect was determined (IFRS 18.123(e)).
-3. Calculate the tax effect at the 25% assignment rate as an illustrative statutory rate (IFRS 18.B141(a); judgement J4).
+3. Calculate the tax effect at 25%, an illustrative statutory rate assumed for this assignment; the facts give no tax rate (IFRS 18.B141(a); judgement J4).
 4. If Saher changes, adds or stops using an MPM, or changes how it determines the tax effects, explain the change and its effects, give the reasons, and restate comparatives unless impracticable; if impracticable, say so (IFRS 18.124–125).
 5. If Saher gives an adjusted EPS (none in the facts), its numerator must be the ordinary equity holders' share of an IFRS 18.69, 86 or 118 subtotal or of an MPM, with basic and diluted amounts of equal prominence, the weighted average ordinary shares as denominator, shown in the notes only, plus the MPM disclosures where the numerator is an MPM (IAS 33.73B, 73C(a)–(d)).
 
@@ -723,7 +723,7 @@ Checks (K4): the "Split or moved" column adds to nil; profit for the period agre
 - **Loan agreement wording.** The EBITDA and finance-cost definitions, and the frozen-or-floating basis, have not been seen; Table 18 rests on judgement J6.
 - **Deposit and T-bill terms.** Whether they qualify as cash equivalents is not known (J3); the category is investing either way.
 - **Form of investor briefings.** Whether EBITDA and Adjusted profit after tax appear in written material (IFRS 18.B119) is not given.
-- **Tax split and rate.** Whether any of the 450 is final or minimum tax (ICAP, 2024, pp. 5, 8) is not given, and the 25% rate is not checked against Saher's tax position.
+- **Tax split and rate.** Whether any of the 450 is final or minimum tax (ICAP, 2024, pp. 5, 8) is not given; the 25% is an illustrative statutory rate assumed for this assignment, as the facts give no tax rate, and it is not checked against Saher's tax position.
 - **Copy of the S.R.O.** Read from the folder copy; not compared with SECP's PDF.
 
 ## References

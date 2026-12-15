@@ -105,7 +105,7 @@ An MPM is a subtotal of income and expenses that Saher uses in public communicat
 
 The inventory write-down (45) is not added back: IFRS 18 separates it from IAS 36 impairments (IFRS 18.83(a)(iv)–(v)). The label must faithfully represent what the subtotal contains (IFRS 18.43). I recommend "Operating profit before depreciation and amortisation (EBITDA)" (judgement J5).
 
-**Adjusted profit after tax.** If given in written investor material, this is an MPM, as no IFRS 18.118 exception applies. Its rationale might be that it shows recurring profit without one-off gains (IFRS 18.123(a)). The tax effect is illustrative, using the 25% assignment rate as the statutory rate (IFRS 18.B141(a); judgement J4):
+**Adjusted profit after tax.** If given in written investor material, this is an MPM, as no IFRS 18.118 exception applies. Its rationale might be that it shows recurring profit without one-off gains (IFRS 18.123(a)). The tax effect is illustrative, using 25%, an illustrative statutory rate assumed for this assignment; the facts give no tax rate (IFRS 18.B141(a); judgement J4):
 
 | Reconciliation | Rs m |
 | --- | --- |
@@ -177,7 +177,7 @@ The standard does not decide these points outright; each is proposed for CFO app
 - **J1. WPPF and WWF are operating.** IFRS 18 is silent on these Pakistani charges; not being treated as IAS 12 tax (IFRS 18.67), they default to operating (IFRS 18.52). ICAP's 2024 guidance does not classify them (ICAP, 2024, p. 9).
 - **J2. The exchange loss on the supplier payable is operating.** A trade payable does not involve only raising finance and carries no identified interest, so the loss follows the purchase into operating (IFRS 18.B53(a), B65, B67).
 - **J3. Bank deposit and T-bill income is investing:** under IFRS 18.53(b) and B39 if cash equivalents, or IFRS 18.53(c), B46(a) and B47(a) if not. Only the route is a judgement.
-- **J4. Presentation choices.** Scrap sales stay outside revenue, as in the facts; their IFRS 15 status was not assessed, but they are operating either way (IFRS 18.52). The vehicle gain is shown separately because Adjusted profit after tax excludes it. The 25% assignment rate is used as an illustrative statutory rate (IFRS 18.B141(a)).
+- **J4. Presentation choices.** Scrap sales stay outside revenue, as in the facts; their IFRS 15 status was not assessed, but they are operating either way (IFRS 18.52). The vehicle gain is shown separately because Adjusted profit after tax excludes it. The 25% used for the tax effect is an illustrative statutory rate assumed for this assignment; the facts give no tax rate (IFRS 18.B141(a)).
 - **J5. EBITDA label** (section 4.3).
 - **J6. Covenant basis** (section 5).
 - **J7. All taxation (450) is IAS 12 tax (IFRS 18.67).** ICAP treats final taxes, and minimum tax in part, as levies under IFRIC 21/IAS 37, not income tax (ICAP, 2024, pp. 5, 8). The facts show no such amounts. Any levy would move to operating (IFRS 18.52), lowering operating profit and profit before tax but not profit for the year. An IASB exposure draft would put taxes imposed as a direct substitute for income taxes in the income taxes category (proposed IFRS 18.67A, B59A; IASB, 2026, pp. 9, 11). It is not yet a requirement; Saher should monitor it.
@@ -204,7 +204,7 @@ The standard does not decide these points outright; each is proposed for CFO app
 - **Deposit and T-bill terms.** Whether they qualify as cash equivalents is not known.
 - **Form of investor briefings.** Whether EBITDA and Adjusted profit after tax appear in written material, making them MPMs (IFRS 18.B119), is not given.
 - **Tax split.** Whether any of the 450 is final tax (for example on the 40 of dividends) or minimum tax, which ICAP treats as levies (ICAP, 2024, pp. 5, 8), is not given. J7 assumes none.
-- **Tax rate.** The 25% assignment rate is not checked against Saher's tax position.
+- **Tax rate.** The 25% is an illustrative statutory rate assumed for this assignment; the facts give no tax rate. It is not checked against Saher's tax position.
 - **FY2027 figures.** Not yet available; FY2026 illustrates the restatement.
 - **Copy of the S.R.O.** Read from the folder copy; not compared with SECP's PDF.
 
