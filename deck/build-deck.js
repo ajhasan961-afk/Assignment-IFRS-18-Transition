@@ -6,14 +6,14 @@ const THEME = {
   headFontFace: "Cambria",
   bodyFontFace: "Calibri",
   colors: {
-    dk1: "1E2430", lt1: "FFFFFF", dk2: "16324F", lt2: "EEF3F7",
+    dk1: "1E2430", lt1: "FFFFFF", dk2: "2E3440", lt2: "EEF3F7",
     accent1: "16324F", // navy
-    accent2: "0E7C7B", // teal
-    accent3: "B7791F", // amber
+    accent2: "0B6B6A", // teal (investing; IFRS 18 periods)
+    accent3: "8F5E0F", // amber (financing; assumptions)
     accent4: "A23B48", // brick
     accent5: "5B6B82", // slate
     accent6: "D9ECEB", // pale teal
-    hlink: "0E7C7B", folHlink: "5B6B82",
+    hlink: "0B6B6A", folHlink: "5B6B82",
   },
 };
 const HEX = THEME.colors;
@@ -54,26 +54,28 @@ pres.defineSlideMaster({
   margin: [0.4, 0.5, 0.9, 0.5],
   objects: [
     { placeholder: { options: { name: "title", type: "title", x: 0.5, y: 0.3, w: 9.6, h: 0.95, fontFace: "Cambria", fontSize: 24, bold: true, color: C.accent1, valign: "middle", align: "left", margin: 0 }, text: "" } },
-    { text: { text: "Saher Distributors Limited (fictional)  ·  IFRS 18 transition  ·  Audit Committee  ·  Draft v3, 15 December 2026", options: { x: 0.5, y: 7.1, w: 10.5, h: 0.25, fontSize: 9, color: C.accent5, margin: 0 } } },
+    { text: { text: "Saher Distributors Limited (fictional)  ·  IFRS 18 transition  ·  Audit Committee  ·  Final draft, 15 December 2026", options: { x: 0.5, y: 7.1, w: 10.5, h: 0.25, fontSize: 10, color: C.accent5, margin: 0 } } },
   ],
-  slideNumber: { x: 12.3, y: 7.1, w: 0.55, h: 0.25, fontSize: 9, color: C.accent5, align: "right" },
+  slideNumber: { x: 12.3, y: 7.1, w: 0.55, h: 0.25, fontSize: 10, color: C.accent5, align: "right" },
 });
 
 // ---------- Helpers ----------
+// Colour roles. Red (accent4) is reserved for CONDITIONAL and high risk; purple only for proposed additions.
+const PUR = "5E4B8B", GRN = "2E7D4F", CHAR = "2E3440", LGREY = "C5CCD6", MGREY = "6B7280";
 const CHIP = {
-  verified: { label: "SOURCED", fill: C.accent2 },
-  illus: { label: "ILLUSTRATIVE · FY2026", fill: C.accent1 },
-  assume: { label: "ASSUMPTION / JUDGEMENT", fill: C.accent3 },
-  cond: { label: "CONDITIONAL SCENARIO", fill: C.accent4 },
-  open: { label: "NOT VERIFIED", fill: C.accent5 },
-  internal: { label: "INTERNAL TARGETS", fill: C.accent5 },
-  added: { label: "PROPOSED ADDITION", fill: C.accent4 },
+  verified: { label: "SOURCED", col: GRN },
+  illus: { label: "ILLUSTRATIVE · FY2026", col: HEX.accent1 },
+  assume: { label: "ASSUMPTION / JUDGEMENT", col: HEX.accent3 },
+  cond: { label: "CONDITIONAL SCENARIO", col: HEX.accent4 },
+  internal: { label: "INTERNAL TARGETS", col: CHAR },
+  added: { label: "PROPOSED ADDITION", col: PUR },
+  open: { label: "NOT VERIFIED", col: MGREY, dash: true },
 };
 function chips(slide, kinds) {
   kinds.forEach((k, i) => {
     slide.addText(CHIP[k].label, {
-      x: 10.45, y: 0.3 + i * 0.36, w: 2.38, h: 0.3, fontSize: 9, bold: true, color: C.background1,
-      fill: { color: CHIP[k].fill }, align: "center", valign: "middle", margin: 0, isTextBox: true,
+      x: 10.45, y: 0.3 + i * 0.36, w: 2.38, h: 0.3, fontSize: 10, bold: true, color: CHIP[k].col,
+      fill: { color: "FFFFFF" }, line: { color: CHIP[k].col, width: 1.25, dashType: CHIP[k].dash ? "dash" : "solid" }, align: "center", valign: "middle", margin: 0, isTextBox: true,
       shape: pres.shapes.ROUNDED_RECTANGLE, rectRadius: 0.08, objectName: "Status chip " + CHIP[k].label,
     });
   });
@@ -125,7 +127,7 @@ pres.addSection({ title: "Opening" });
   const legend = ["verified", "illus", "assume", "cond", "internal", "added", "open"];
   s.addText("How to read the status tags on each slide", { x: 0.8, y: 5.55, w: 8, h: 0.3, fontSize: 12, bold: true, color: C.accent6, margin: 0, isTextBox: true });
   legend.forEach((k, i) => {
-    s.addText(CHIP[k].label, { x: 0.8 + (i % 4) * 2.95, y: 5.95 + Math.floor(i / 4) * 0.42, w: 2.8, h: 0.32, fontSize: 10, bold: true, color: C.background1, fill: { color: CHIP[k].fill }, line: { color: HEX.lt1, width: 0.75 }, align: "center", valign: "middle", margin: 0, isTextBox: true, shape: pres.shapes.ROUNDED_RECTANGLE, rectRadius: 0.08 });
+    s.addText(CHIP[k].label, { x: 0.8 + (i % 4) * 2.95, y: 5.95 + Math.floor(i / 4) * 0.42, w: 2.8, h: 0.32, fontSize: 10, bold: true, color: CHIP[k].col, fill: { color: "FFFFFF" }, line: { color: CHIP[k].col, width: 1.25, dashType: CHIP[k].dash ? "dash" : "solid" }, align: "center", valign: "middle", margin: 0, isTextBox: true, shape: pres.shapes.ROUNDED_RECTANGLE, rectRadius: 0.08 });
   });
   s.addNotes(
 `[0:30] This item asks the Committee for decisions on the IFRS 18 transition. I will take about 13 minutes and leave 7 for discussion and the resolutions on slide 12.
@@ -140,13 +142,13 @@ How to read the slides: the tag in the top-right corner says what kind of conten
   chips(s, ["verified", "illus"]);
   const stats = [
     ["1,060", "Profit for the year: unchanged", "Presentation and disclosure only; recognition and measurement stay with other Standards (IFRS 18.1, 4)."],
-    ["FY2028", "First IFRS 18 year, to 30 June 2028", "FY2027 is restated; the first IFRS 18 quarterly report is for the quarter to 30 September 2027 (IFRS 18.C1–C5)."],
+    ["FY2028", "First IFRS 18 year, to 30 June 2028", "FY2027 is restated; the first IFRS 18 quarterly report is for the quarter to 30 September 2027 (IFRS 18.C1, C2–C3, C4–C5)."],
     ["(180)", "Operating profit and EBITDA (FY2026)", "Investment income moves to investing (IFRS 18.53(b)–(c), 70): operating profit 1,845 → 1,665; EBITDA 2,145 → 1,965 (IFRS 18.118(b)). Covenant effect is conditional: slide 6."],
   ];
   stats.forEach((r, i) => {
     const y = 1.45 + i * 1.68;
     card(s, 0.5, y, 6.9, 1.5, C.background2, "Key message " + (i + 1));
-    s.addText(r[0], { x: 0.65, y: y + 0.15, w: 1.95, h: 1.2, fontFace: "Cambria", fontSize: 30, bold: true, color: i === 2 ? C.accent4 : C.accent2, valign: "middle", margin: 0, isTextBox: true });
+    s.addText(r[0], { x: 0.65, y: y + 0.15, w: 1.95, h: 1.2, fontFace: "Cambria", fontSize: 30, bold: true, color: i === 2 ? C.accent3 : C.accent1, valign: "middle", margin: 0, isTextBox: true });
     s.addText([
       { text: r[1], options: { bold: true, color: C.accent1, fontSize: 15, breakLine: true } },
       { text: r[2], options: { color: C.text1, fontSize: 13 } },
@@ -163,12 +165,12 @@ How to read the slides: the tag in the top-right corner says what kind of conten
   ];
   ds.forEach((d, i) => {
     const y = 2.12 + i * 0.8;
-    s.addText(d[0], { x: 7.95, y: y + 0.05, w: 0.55, h: 0.5, fill: { color: i < 2 ? C.accent2 : C.accent4 }, color: C.background1, bold: true, fontSize: 13, align: "center", valign: "middle", margin: 0, isTextBox: true, shape: pres.shapes.OVAL });
+    s.addText(d[0], { x: 7.95, y: y + 0.05, w: 0.55, h: 0.5, fill: { color: i < 2 ? "FFFFFF" : PUR }, line: { color: "FFFFFF", width: 1 }, color: i < 2 ? C.accent1 : C.background1, bold: true, fontSize: 13, align: "center", valign: "middle", margin: 0, isTextBox: true, shape: pres.shapes.OVAL });
     s.addText(d[1], { x: 8.65, y, w: 4.0, h: 0.68, fontSize: 12.5, color: C.background1, valign: "middle", margin: 0, isTextBox: true });
   });
-  s.addText([{ text: "● ", options: { color: C.accent2 } }, { text: "from the CFO paper   ", options: {} }, { text: "● ", options: { color: C.accent4 } }, { text: "proposed addition", options: {} }],
+  s.addText([{ text: "White badge: ", options: { bold: true, color: "FFFFFF" } }, { text: "from the CFO paper    ", options: {} }, { text: "Purple badge: ", options: { bold: true, color: "CFC5EE" } }, { text: "proposed addition", options: {} }],
     { x: 7.95, y: 5.95, w: 4.7, h: 0.28, fontSize: 10.5, color: C.accent6, margin: 0, isTextBox: true });
-  src(s, [{ t: "IFRS 18.1, 4, 53(b)–(c), 70, 118(b), C1–C5", u: "ifrs18" }, { t: "SECP, 2025, p. 1", u: "sro" }, "figures and recommendations: CFO paper, sections 1, 5 and 7"]);
+  src(s, [{ t: "IFRS 18.1, 4, 53(b)–(c), 70, 118(b), C1, C2–C3, C4–C5", u: "ifrs18" }, { t: "SECP, 2025, p. 1", u: "sro" }, "figures and recommendations: CFO paper, sections 1, 5 and 7"]);
   s.addNotes(
 `[1:30] Three messages. First, profit for the year of 1,060 does not change: IFRS 18 is about presentation. Our underlying profitability and cash generation are unaffected.
 
@@ -186,11 +188,11 @@ pres.addSection({ title: "What changes" });
   const s = content("IFRS 18 applies from the year ending 30 June 2028; FY2027 becomes the restated comparative", "What changes");
   chips(s, ["verified"]);
   const y0 = 1.95;
-  s.addText("1 January 2027: effective date (periods beginning on or after)", { x: 4.2, y: y0 - 0.5, w: 6, h: 0.3, fontSize: 12.5, bold: true, color: C.accent4, margin: 0, isTextBox: true });
-  s.addShape(pres.shapes.LINE, { x: 4.85, y: y0 - 0.18, w: 0, h: 1.4, line: { color: HEX.accent4, width: 2, dashType: "dash" }, objectName: "Effective date marker" });
+  s.addText("1 January 2027: effective date (periods beginning on or after)", { x: 4.2, y: y0 - 0.5, w: 6, h: 0.3, fontSize: 12.5, bold: true, color: C.text2, margin: 0, isTextBox: true });
+  s.addShape(pres.shapes.LINE, { x: 4.85, y: y0 - 0.18, w: 0, h: 1.4, line: { color: CHAR, width: 2, dashType: "dash" }, objectName: "Effective date marker" });
   const bars = [
-    [0.5, 2.95, C.accent5, "FY2026", "to 30 Jun 2026 · IAS 1", "Illustrative figures in this deck"],
-    [3.5, 4.1, C.accent3, "FY2027", "1 Jul 2026 – 30 Jun 2027", "Published under IAS 1; restated as the comparative"],
+    [0.5, 2.95, MGREY, "FY2026", "to 30 Jun 2026 · IAS 1", "Illustrative figures in this deck"],
+    [3.5, 4.1, C.accent5, "FY2027", "1 Jul 2026 – 30 Jun 2027", "Published under IAS 1; restated as the comparative"],
     [7.65, 5.18, C.accent2, "FY2028", "1 Jul 2027 – 30 Jun 2028", "First IFRS 18 annual period; first IFRS 18 quarter to 30 Sep 2027"],
   ];
   bars.forEach(([x, w, col, a, b, c]) => {
@@ -201,7 +203,7 @@ pres.addSection({ title: "What changes" });
   const facts = [
     ["Rule", "IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027. Saher's FY2027 begins on 1 July 2026, so FY2028 is the first IFRS 18 year. Early application is permitted if disclosed; the plan assumes none.", "IFRS 18.C1, C8"],
     ["Transition", "Retrospective: FY2027 is restated, and the FY2028 annual report reconciles each FY2027 line item between IFRS 18 and IAS 1.", "IFRS 18.C2–C3"],
-    ["Pakistan", "ICAP's Council approved adoption in August 2025. SECP's S.R.O. 2444(I)/2025 (12 December 2025) adopts IFRS 18 from 1 January 2027; IFRS 19 is limited to unlisted subsidiaries, so Saher, a listed company, applies IFRS 18 in full.", "ICAP, 2025, pp. 162–163; SECP, 2025, p. 1"],
+    ["Pakistan", "ICAP's Accounting Standards Board recommended adoption; ICAP's Council approved it in August 2025 and recommended it to SECP. SECP's S.R.O. 2444(I)/2025 (12 December 2025) adopts IFRS 18 from 1 January 2027 and limits IFRS 19 to unlisted subsidiaries without public accountability, so Saher, a listed company, applies IFRS 18 in full.", "ICAP, 2025, pp. 162–163; SECP, 2025, p. 1"],
   ];
   facts.forEach((f, i) => {
     const y = 3.35 + i * 1.07;
@@ -214,7 +216,7 @@ pres.addSection({ title: "What changes" });
   s.addNotes(
 `[0:45] IFRS 18 applies to periods beginning on or after 1 January 2027 (C1). Our FY2027 begins on 1 July 2026, so our first IFRS 18 year is FY2028. Because the standard is applied retrospectively, FY2027 must be restated, with a line-by-line reconciliation to IAS 1 in the FY2028 report (C2–C3).
 
-In Pakistan, ICAP's Council approved adoption in August 2025 and SECP's S.R.O. 2444(I)/2025 gives it legal effect. As a listed company we apply IFRS 18 in full. One caveat: our copy of the S.R.O. has not yet been compared with SECP's published PDF.`);
+In Pakistan, ICAP's Accounting Standards Board recommended adoption, ICAP's Council approved it in August 2025 and recommended it to SECP, and SECP's S.R.O. 2444(I)/2025 gives it legal effect. As a listed company we apply IFRS 18 in full. One caveat: our copy of the S.R.O. has not yet been compared with SECP's published PDF.`);
 }
 
 // =========================================================
@@ -223,25 +225,25 @@ In Pakistan, ICAP's Council approved adoption in August 2025 and SECP's S.R.O. 2
   const s = content("Every income and expense item goes into one of five categories, with three required subtotals", "What changes");
   chips(s, ["verified", "illus"]);
   const cats = [
-    ["Operating", "1,665", C.accent1, "Default category: trading results, scrap sales 100, vehicle gain 30, WPPF/WWF (70), exchange loss (25)", "IFRS 18.52, B42"],
-    ["Investing", "255", C.accent2, "Associate 75; bank deposits and T-bills 140; dividends from listed shares 40", "IFRS 18.53–56"],
-    ["Financing", "(410)", C.accent3, "Interest on running finance and term loan (350); lease interest (60)", "IFRS 18.59–61"],
+    ["Operating", "1,665", C.accent1, "Default category: revenue, cost of sales, distribution and administrative expenses; scrap sales 100; vehicle gain 30; WPPF and WWF (70); exchange loss (25)", "IFRS 18.52, B42"],
+    ["Investing", "255", C.accent2, "Share of profit of associate 75 (53(a), 55(a), B43(a)); bank deposits and T-bills 140 (53(b)/(c), 56); dividends from listed shares 40 (53(c), B46(a), B47(b))", "IFRS 18.53–54"],
+    ["Financing", "(410)", C.accent3, "Interest on running finance and term loan (350); interest on lease liabilities (60)", "IFRS 18.59–61"],
     ["Income taxes", "(450)", C.accent5, "All 450 assumed to be IAS 12 income tax (judgement J7)", "IFRS 18.67"],
-    ["Discontinued", "nil", C.accent4, "None in the facts", "IFRS 18.68"],
+    ["Discontinued", "nil", MGREY, "None in the facts", "IFRS 18.68"],
   ];
   cats.forEach((c, i) => {
     const x = 0.5 + i * 2.5, y = 1.45, w = 2.33;
     card(s, x, y, w, 3.15, C.background2, c[0] + " card");
     s.addText(c[0], { x, y, w, h: 0.5, fill: { color: c[2] }, color: C.background1, bold: true, fontSize: 15, align: "center", valign: "middle", margin: 0, isTextBox: true, shape: pres.shapes.ROUNDED_RECTANGLE, rectRadius: 0.08 });
     s.addText(c[1], { x: x + 0.1, y: y + 0.6, w: w - 0.2, h: 0.65, fontFace: "Cambria", fontSize: 28, bold: true, color: c[2], align: "center", valign: "middle", margin: 0, isTextBox: true });
-    s.addText(c[3], { x: x + 0.15, y: y + 1.3, w: w - 0.3, h: 1.45, fontSize: 12.5, color: C.text1, valign: "top", margin: 0, isTextBox: true });
+    s.addText(c[3], { x: x + 0.15, y: y + 1.25, w: w - 0.3, h: 1.5, fontSize: 11.5, color: C.text1, valign: "top", margin: 0, isTextBox: true });
     s.addText(c[4], { x: x + 0.15, y: y + 2.78, w: w - 0.3, h: 0.3, fontSize: 11, italic: true, color: C.accent2, valign: "middle", margin: 0, isTextBox: true });
   });
   s.addText("Required subtotals (IFRS 18.69–72)", { x: 0.5, y: 4.82, w: 5, h: 0.35, fontSize: 14, bold: true, color: C.accent1, margin: 0, isTextBox: true });
   const subs = [["Operating profit", "1,665"], ["Profit before financing and income taxes", "1,920"], ["Profit for the year", "1,060"]];
   subs.forEach((t, i) => {
     const x = 0.5 + i * 3.0;
-    s.addShape(pres.shapes.CHEVRON, { x, y: 5.25, w: 2.9, h: 1.0, fill: { color: i === 2 ? C.accent2 : C.accent1 }, line: { color: HEX.lt1, width: 0 }, objectName: "Subtotal " + t[0] });
+    s.addShape(pres.shapes.CHEVRON, { x, y: 5.25, w: 2.9, h: 1.0, fill: { color: i === 2 ? CHAR : C.accent1 }, line: { color: HEX.lt1, width: 0 }, objectName: "Subtotal " + t[0] });
     s.addText([{ text: t[1], options: { bold: true, fontSize: 17, breakLine: true } }, { text: t[0], options: { fontSize: 11 } }],
       { x: x + 0.45, y: 5.28, w: 2.05, h: 0.95, color: C.background1, align: "center", valign: "middle", margin: 0, isTextBox: true });
   });
@@ -249,7 +251,7 @@ In Pakistan, ICAP's Council approved adoption in August 2025 and SECP's S.R.O. 2
     { text: "Why the rules are simple for Saher: ", options: { bold: true, color: C.accent1 } },
     { text: "it has no main business activity of investing in assets or financing customers (IFRS 18.49, B30–B41), so the paragraph 73 exception does not apply (IFRS 18.73).", options: { color: C.text1 } },
   ], { x: 9.6, y: 4.85, w: 3.23, h: 1.55, fontSize: 12.5, valign: "top", margin: 0, isTextBox: true });
-  src(s, [{ t: "IFRS 18.47, 49, 52–56, 59–61, 67–73, B30–B42", u: "ifrs18" }, "mapping and totals: CFO paper, Table 4.1; manual, Tables 11–12"]);
+  src(s, [{ t: "IFRS 18.47, 49, 52, 53–54, 59–61, 67, 68, 69–72, 73, B30–B41, B42", u: "ifrs18" }, "mapping and totals: CFO paper, Table 4.1; manual, Tables 11–12"]);
   s.addNotes(
 `[0:45] Every item now goes into one of five categories (IFRS 18.47). Because we neither invest nor finance customers as a main business, the rules are simple: operating is the default, 1,665 on FY2026 figures; investing holds the associate, deposits and T-bills, and dividends, 255; financing holds borrowing and lease interest, 410; income taxes, 450.
 
@@ -263,16 +265,16 @@ pres.addSection({ title: "Financial impact" });
   const s = content("Financial impact: 180 moves out of operating profit; profit for the year and cash are unchanged", "Financial impact");
   chips(s, ["illus", "cond"]);
   const steps = [
-    ["IAS 1 operating profit", 1845, "total", C.accent5],
-    ["Bank and T-bill income", -140, "delta", C.accent3],
-    ["Dividends", -40, "delta", C.accent3],
+    ["IAS 1 operating profit", 1845, "total", LGREY],
+    ["Bank and T-bill income", -140, "delta", C.accent2],
+    ["Dividends", -40, "delta", C.accent2],
     ["IFRS 18 operating profit", 1665, "total", C.accent1],
     ["Investing (75 + 140 + 40)", 255, "delta", C.accent2],
     ["Profit before financing and income taxes", 1920, "total", C.accent1],
     ["Financing", -410, "delta", C.accent3],
     ["Profit before taxation", 1510, "total", C.accent1],
-    ["Income taxes", -450, "delta", C.accent3],
-    ["Profit for the year", 1060, "total", C.accent2],
+    ["Income taxes", -450, "delta", C.accent5],
+    ["Profit for the year", 1060, "total", CHAR],
   ];
   s.addText("Bridge: IAS 1 operating profit to profit for the year (FY2026, Rs m)", { x: 0.5, y: 1.4, w: 7.5, h: 0.32, fontSize: 13, bold: true, color: C.accent1, margin: 0, isTextBox: true });
   const x0 = 0.5, base = 5.2, scale = 3.0 / 1920, step = 0.76, bw = 0.54;
@@ -289,23 +291,23 @@ pres.addSection({ title: "Financial impact" });
     s.addText(txt, { x: x - 0.12, y: top - 0.3, w: bw + 0.24, h: 0.27, fontSize: 12, bold: true, color: C.text1, align: "center", margin: 0, isTextBox: true });
     s.addText(label, { x: x0 + i * step, y: base + 0.06, w: step - 0.03, h: 0.95, fontSize: 10.5, color: C.text1, align: "center", valign: "top", margin: 0, isTextBox: true });
   });
-  s.addText([{ text: "■ ", options: { color: C.accent3 } }, { text: "reclassified or deducted   " }, { text: "■ ", options: { color: C.accent1 } }, { text: "IFRS 18 subtotal   " }, { text: "■ ", options: { color: C.accent5 } }, { text: "IAS 1 subtotal" }],
+  s.addText([{ text: "■ ", options: { color: C.accent2 } }, { text: "investing  " }, { text: "■ ", options: { color: C.accent3 } }, { text: "financing  " }, { text: "■ ", options: { color: C.accent5 } }, { text: "income taxes  " }, { text: "■ ", options: { color: C.accent1 } }, { text: "IFRS 18 subtotal  " }, { text: "■ ", options: { color: LGREY } }, { text: "IAS 1 subtotal  " }, { text: "■ ", options: { color: CHAR } }, { text: "profit for the year" }],
     { x: 0.5, y: 6.25, w: 7.6, h: 0.28, fontSize: 10.5, color: C.accent5, margin: 0, isTextBox: true });
   const rows = [
     [TH("Measure (FY2026)"), TH("IAS 1", R), TH("IFRS 18", R), TH("Change")],
-    [TD("Operating profit"), TD("1,845", R), TD("1,665", R), TD("(180) moved", { color: C.accent4 })],
+    [TD("Operating profit"), TD("1,845", R), TD("1,665", R), TD("(180) moved to investing", { bold: true })],
     [TD("Profit before financing and income taxes"), TD("–", R), TD("1,920", R), TD("New subtotal")],
     [TD("Profit before taxation"), TD("1,510", R), TD("1,510", R), TD("nil; conditional on J7 (no levy)", { color: C.accent4, italic: true })],
     [TD("Profit for the year", shade()), TD("1,060", shade(R)), TD("1,060", shade(R)), TD("nil", shade())],
-    [TD("EBITDA"), TD("2,145", R), TD("1,965", R), TD("(180) re-based", { color: C.accent4 })],
+    [TD("EBITDA"), TD("2,145", R), TD("1,965", R), TD("(180) re-based", { bold: true })],
     [TD("Covenant cover (min. 4×)"), TD("5.23×", R), TD("4.79×", R), TD("Conditional on J6 (floating)", { color: C.accent4, italic: true })],
     [TD("Net change in cash"), TD("–", R), TD("–", R), TD("nil; flows reclassified")],
   ];
   s.addTable(rows, { x: 8.3, y: 1.4, w: 4.53, colW: [1.9, 0.68, 0.72, 1.23], fontSize: 12, color: HEX.dk1, rowH: 0.47, border: BRD, valign: "middle", margin: [0, 0.06, 0, 0.06], objectName: "Impact summary table" });
   card(s, 8.3, 5.4, 4.53, 1.15, C.accent1, "Message box");
-  s.addText("No income is lost and performance is unchanged: the 180 is bank and T-bill income and dividends presented in investing (IFRS 18.1, 4, 53).",
+  s.addText("No income is lost and performance is unchanged (IFRS 18.1, 4): the 180 is bank and T-bill income and dividends presented in investing (IFRS 18.53(b)–(c), 70).",
     { x: 8.45, y: 5.45, w: 4.25, h: 1.05, fontSize: 12, color: C.background1, valign: "middle", margin: 0, isTextBox: true });
-  src(s, [{ t: "IFRS 18.1, 4, 52–53, 59, 67, 69–70, 118(b)", u: "ifrs18" }, { t: "IAS 7.18(b), 34A (" + AMD + ")", u: "ifrs18" }, "figures: CFO paper, sections 1, 4.2–4.5, 5; manual, Tables 13–15, 17–18, 21"]);
+  src(s, [{ t: "IFRS 18.1, 4, 52, 53(b)–(c), 59–61, 67, 69–72, 118(b)", u: "ifrs18" }, { t: "IAS 7.18(b), 34A", u: "ifrs18" }, "figures: CFO paper, sections 1, 4.2–4.5, 5; manual, Tables 13–15, 17–18, 21"]);
   s.addNotes(
 `[1:30] This is the financial impact on one page, on FY2026 figures.
 
@@ -320,7 +322,7 @@ The table on the right summarises what the Committee will see. Operating profit 
   const s = content("Loan covenant: passes in both modelled scenarios on FY2026 figures; headroom depends on the lender's definition", "Financial impact");
   chips(s, ["illus", "cond"]);
   s.addChart(pres.charts.BAR, [{ name: "Cover (times)", labels: ["Scenario B: frozen (IAS 1)", "Scenario A: floating (IFRS 18)", "Covenant minimum"], values: [5.23, 4.79, 4.0] }], {
-    x: 0.5, y: 1.4, w: 5.5, h: 3.3, barDir: "bar", chartColors: [HEX.accent5, HEX.accent1, HEX.accent4],
+    x: 0.5, y: 1.4, w: 5.5, h: 3.3, barDir: "bar", chartColors: [HEX.accent5, HEX.accent1, CHAR],
     showValue: true, dataLabelPosition: "outEnd", dataLabelFontSize: 13, dataLabelFontBold: true, dataLabelColor: HEX.dk1, dataLabelFormatCode: "0.00\"×\"", dataLabelFontFace: "+mn-lt",
     catAxisLabelColor: HEX.dk1, catAxisLabelFontSize: 11.5, catAxisLabelFontFace: "+mn-lt", valAxisHidden: true, valAxisMinVal: 0, valAxisMaxVal: 6,
     valGridLine: { style: "none" }, catGridLine: { style: "none" }, showLegend: false,
@@ -339,7 +341,7 @@ The table on the right summarises what the Committee will see. Operating profit 
   const sc = [
     ["A", "Floating: follows the published accounts", "Assumed (J6). Cover 4.79×; EBITDA could fall by 325 (16.5%) before breach. Use the IFRS 18 figures.", C.accent1],
     ["B", "Frozen: standards fixed at signing", "Cover 5.23×; headroom 505 (23.5%). Keep the IAS 1 mapping and run a second calculation for each test period.", C.accent5],
-    ["C", "Any other definition", "For example different finance costs: recalculate, record in the judgement log and refer to the CFO before the next test.", C.accent4],
+    ["C", "Any other definition", "For example different finance costs: recalculate, record in the judgement log and refer to the CFO before the next test.", CHAR],
   ];
   const tagT = ["assumed (J6); loan agreement not seen", "if the agreement fixes standards at signing", "not modelled; depends on wording"];
   sc.forEach((c, i) => {
@@ -351,7 +353,7 @@ The table on the right summarises what the Committee will see. Operating profit 
     cond(s, 9.0, y - 0.13, 3.75, tagT[i]);
   });
   card(s, 6.35, 5.38, 6.48, 1.17, C.accent1, "Committee question");
-  s.addText([{ text: "For the Committee (D3): ", options: { bold: true, color: C.accent6 } },
+  s.addText([{ text: "For the Committee (D3, proposed addition): ", options: { bold: true, color: "CFC5EE" } },
     { text: "the CFO writes to the lender by 31 January 2027, with agreement by 30 June 2027. We propose the reply is reported before the March 2027 meeting. FY2026 figures only: actual tests use test-period figures.", options: { color: C.background1 } }],
     { x: 6.55, y: 5.43, w: 6.1, h: 1.07, fontSize: 12, valign: "middle", margin: 0, isTextBox: true });
   src(s, [{ t: "IFRS 18.118(b)", u: "ifrs18" }, "loan agreement not seen (J6); figures: CFO paper, sections 4.3 and 5, recommendation 4; manual, Table 18"]);
@@ -370,24 +372,24 @@ The covenant passes in A and B on FY2026 figures. The weakening in A is presenta
 // =========================================================
 // 7. Disclosures: MPM and nature of expense
 {
-  const s = content("Two new disclosures: a performance-measure note and a nature-of-expense note", "Financial impact");
+  const s = content("Two new disclosures: a management-defined performance measure (MPM) note and a nature-of-expense note", "Financial impact");
   chips(s, ["illus", "assume", "open"]);
   // left: MPM
   s.addText("Management-defined performance measure (MPM)", { x: 0.5, y: 1.42, w: 6, h: 0.35, fontSize: 15, bold: true, color: C.accent1, margin: 0, isTextBox: true });
-  s.addText([{ text: "Adjusted profit after tax needs one MPM note (purpose, calculation, reconciliation, tax and NCI effects) if used in investor presentations or press releases; oral briefings and social media do not count.  ", options: { color: C.text1 } }, { text: "IFRS 18.117, 122–123, B119", options: { italic: true, color: C.accent2, fontSize: 11 } }],
-    { x: 0.5, y: 1.8, w: 6.0, h: 0.78, fontSize: 12, valign: "top", margin: 0, isTextBox: true });
+  s.addText([{ text: "If used in investor presentations or press releases (not oral briefings or social media), Adjusted profit after tax needs one note: why it is useful, how it is calculated, a reconciliation, tax and non-controlling-interest effects, the tax method, and a statement that MPMs may not be comparable with other entities'.  ", options: { color: C.text1 } }, { text: "IFRS 18.117, 122–123, B119", options: { italic: true, color: C.accent2, fontSize: 11 } }],
+    { x: 0.5, y: 1.8, w: 6.0, h: 0.78, fontSize: 11, valign: "top", margin: 0, isTextBox: true });
   const mrows = [
     [TH("Reconciliation (FY2026)"), TH("Rs m", R)],
     [TD("Profit for the year (IFRS 18.69(c))"), TD("1,060.0", R)],
-    [TD("Less: gain on disposal of vehicles"), TD("(30.0)", R)],
-    [TD("Tax effect at 25% (J4, illustrative)"), TD("7.5", R)],
-    [TD("Non-controlling interests (assumed nil)"), TD("nil", R)],
+    [TD("Less: gain on disposal of delivery vehicles"), TD("(30.0)", R)],
+    [TD("Income tax effect of the reconciling item at 25% (J4)"), TD("7.5", R)],
+    [TD("Effect on non-controlling interests (assumed nil)"), TD("nil", R)],
     [TD("Adjusted profit after tax", shade()), TD("1,037.5", shade(R))],
   ];
   cond(s, 0.5, 2.6, 6.0, "an MPM only if used in written public communications (IFRS 18.B119)");
   s.addTable(mrows, { x: 0.5, y: 2.95, w: 6.0, colW: [4.6, 1.4], fontSize: 12.5, color: HEX.dk1, rowH: 0.38, border: BRD, valign: "middle", margin: [0, 0.08, 0, 0.08], objectName: "MPM reconciliation" });
   card(s, 0.5, 5.4, 6.0, 1.12, C.background2, "MPM open points");
-  s.addText([{ text: "Open: ", options: { bold: true, color: C.accent3 } }, { text: "whether the measure appears in written material is not confirmed; the 25% rate is not checked. EBITDA on the 118(b) basis needs no MPM note. MPM disclosures also go in each FY2028 quarter (IAS 34.16A(m)).", options: { color: C.text1 } }],
+  s.addText([{ text: "Open: ", options: { bold: true, color: C.accent3 } }, { text: "whether the measure appears in written material is not confirmed; the 25% rate is not checked. EBITDA on the 118(b) basis needs no MPM note. If an MPM is used, its disclosures also go in the quarterly reports (IAS 34.16A(m)).", options: { color: C.text1 } }],
     { x: 0.65, y: 5.45, w: 5.7, h: 1.02, fontSize: 12, valign: "middle", margin: 0, isTextBox: true });
   // right: nature
   s.addText("Nature-of-expense note (expenses stay by function)", { x: 6.85, y: 1.42, w: 6, h: 0.35, fontSize: 15, bold: true, color: C.accent1, margin: 0, isTextBox: true });
@@ -395,19 +397,19 @@ The covenant passes in A and B on FY2026 figures. The weakening in A is presenta
     { x: 6.85, y: 1.8, w: 5.98, h: 1.05, fontSize: 12, valign: "top", margin: 0, isTextBox: true });
   const nrows = [
     [TH("Nature total"), TH("Rs m", R), TH("Function line(s), from the facts")],
-    [TD("Depreciation"), TD("280", R), TD("Distribution (vehicles); rest not given", { color: C.accent4 })],
+    [TD("Depreciation"), TD("280", R), TD("Distribution (vehicles); rest not given", { italic: true, color: C.text2 })],
     [TD("Amortisation"), TD("20", R), TD("Administrative (software)")],
-    [TD("Employee benefits"), TD("1,150", R), TD("Split not given", { color: C.accent4 })],
-    [TD("Impairments (IAS 36)"), TD("assumed nil", R), TD("–")],
+    [TD("Employee benefits"), TD("1,150", R), TD("Split not given", { italic: true, color: C.text2 })],
+    [TD("Impairment losses (IAS 36)"), TD("assumed nil", R), TD("–")],
     [TD("Inventory write-downs"), TD("45", R), TD("Cost of sales")],
   ];
   s.addTable(nrows, { x: 6.85, y: 2.95, w: 5.98, colW: [1.95, 1.2, 2.83], fontSize: 12.5, color: HEX.dk1, rowH: 0.38, border: BRD, valign: "middle", margin: [0, 0.08, 0, 0.08], objectName: "Nature note table" });
   card(s, 6.85, 5.4, 5.98, 1.12, C.background2, "Nature data gap");
-  s.addText([{ text: "Data gap: ", options: { bold: true, color: C.accent4 } }, { text: "cost-centre analysis of depreciation and employee benefits, and any capitalised amounts (IFRS 18.B84(b)), due from Head of Costing / FP&A by 31 March 2027.", options: { color: C.text1 } }],
+  s.addText([{ text: "Data gap: ", options: { bold: true, color: C.text2 } }, { text: "cost-centre analysis of depreciation and employee benefits, and any capitalised amounts (IFRS 18.B84(b)), due from Head of Costing / FP&A by 31 March 2027.", options: { color: C.text1 } }],
     { x: 7.0, y: 5.45, w: 5.7, h: 1.02, fontSize: 12, valign: "middle", margin: 0, isTextBox: true });
-  src(s, [{ t: "IFRS 18.41–42, 69(c), 82(b), 83, 117–123, B25–B26, B84(b), B119, B141(a)", u: "ifrs18" }, { t: "IAS 34.16A(m) (" + AMD + ")", u: "ifrs18" }, "figures: CFO paper, sections 4.3–4.4; manual, Tables 16, 19"]);
+  src(s, [{ t: "IFRS 18.41–42, 69(c), 82(b), 83, 117–123, B25–B26, B84(b), B119, B141(a)", u: "ifrs18" }, { t: "IAS 34.16A(m)", u: "ifrs18" }, "figures: CFO paper, sections 4.3–4.4; manual, Tables 16, 19"]);
   s.addNotes(
-`[1:00] Two new notes. On the left: if Adjusted profit after tax is used in written investor material, it becomes a management-defined performance measure and needs one note with a reconciliation. On FY2026 figures that gives 1,037.5, using an illustrative 25% tax rate. We still need to confirm whether the measure is used in writing, and the actual rate. Re-based EBITDA is a listed subtotal, so it needs no such note.
+`[1:00] Two new notes. On the left: if Adjusted profit after tax is used in written investor material, it becomes a management-defined performance measure and needs one note: why it is useful, how it is calculated, a reconciliation with tax and non-controlling-interest effects, the tax method, and a statement that such measures may not be comparable. On FY2026 figures that gives 1,037.5, using an illustrative 25% tax rate. We still need to confirm whether the measure is used in writing, and the actual rate. Re-based EBITDA is a listed subtotal, so it needs no such note.
 
 On the right: we keep presenting expenses by function, but must disclose the nature of expenses by line item. We know where amortisation and inventory write-downs sit, but not the split of depreciation or of employee benefits of 1,150. Costing will provide it by 31 March 2027.`);
 }
@@ -417,7 +419,7 @@ On the right: we keep presenting expenses by function, but must disclose the nat
 {
   const s = content("Cash flows are reclassified, not reduced: the net change in cash is nil", "Financial impact");
   chips(s, ["illus", "verified"]);
-  const tiles = [["+220", "Operating", C.accent1], ["+175", "Investing", C.accent2], ["(395)", "Financing", C.accent3], ["nil", "Net change in cash", C.accent5]];
+  const tiles = [["+220", "Operating", C.accent1], ["+175", "Investing", C.accent2], ["(395)", "Financing", C.accent3], ["nil", "Net change in cash", CHAR]];
   tiles.forEach((t, i) => {
     const x = 0.5 + i * 3.13;
     card(s, x, 1.42, 2.95, 1.2, t[2], "Tile " + t[1]);
@@ -438,9 +440,9 @@ On the right: we keep presenting expenses by function, but must disclose the nat
     { text: "1,510 + 410 − 180 − 75 = 1,665", options: { color: C.accent1, bold: true, fontSize: 15 } }],
     { x: 8.6, y: 2.95, w: 4.1, h: 2.55, fontSize: 13, valign: "middle", margin: 0, isTextBox: true });
   s.addText([{ text: "Timing: ", options: { bold: true, color: C.accent1 } }, { text: "the IAS 7 amendments apply with IFRS 18, so first in FY2028, with FY2027 restated (IAS 7.64; IFRS 18.31). ", options: { color: C.text1 } },
-    { text: "Not in the facts: ", options: { bold: true, color: C.accent4 } }, { text: "current section totals, working capital, tax paid and disposal proceeds, so only the changes are shown. A higher operating cash flow is a presentation effect, not better performance.", options: { color: C.text1 } }],
+    { text: "Not in the facts: ", options: { bold: true, color: C.text2 } }, { text: "current section totals, working capital, tax paid and disposal proceeds, so only the changes are shown. A higher operating cash flow is a presentation effect, not better performance.", options: { color: C.text1 } }],
     { x: 0.5, y: 5.8, w: 12.33, h: 0.8, fontSize: 12.5, valign: "top", margin: 0, isTextBox: true });
-  src(s, [{ t: "IAS 7.18(b), 20, 33A, 34A, 64 (" + AMD + ")", u: "ifrs18" }, { t: "IFRS 18.31", u: "ifrs18" }, "figures: CFO paper, section 4.5; manual, Tables 21–22"]);
+  src(s, [{ t: "IAS 7.18(b), 20, 33A, 34A, 64", u: "ifrs18" }, { t: "IFRS 18.31", u: "ifrs18" }, "figures: CFO paper, section 4.5; manual, Tables 21–22"]);
   s.addNotes(
 `[0:45] The cash flow statement changes through IFRS 18's amendments to IAS 7. The indirect method starts from operating profit (IAS 7.18(b)). With no specified main business activity, interest paid moves to financing, and interest and dividends received move to investing (IAS 7.34A).
 
@@ -455,21 +457,21 @@ pres.addSection({ title: "Implementation" });
   chips(s, ["verified"]);
   const rows = [
     [TH("Report"), TH("Basis"), TH("What it must contain"), TH("Statutory deadline")],
-    [TD("FY2027 annual (to 30 Jun 2027)", { bold: true }), TD("IAS 1"), TD("Disclose that IFRS 18 is issued but not yet applied, and its expected impact (IAS 8.30–31)"), TD("AGM by 28 Oct 2027; statements sent 21 days before")],
-    [TD("FY2028 Q1 (to 30 Sep 2027)", { bold: true, color: C.accent4 }), TD("IFRS 18", { bold: true }), TD("IFRS 18 headings and required subtotals; reconcile each line for the quarter to 30 Sep 2026; MPM disclosures (IFRS 18.C4–C5; IAS 34.16A(m))"), TD("30 Oct 2027 (30 days)")],
+    [TD("FY2027 annual (to 30 Jun 2027)", { bold: true }), TD("IAS 1"), TD("Disclose that IFRS 18 is issued but not yet applied, and its expected impact (IAS 8.30–31)"), TD("AGM by 28 Oct 2027; statements sent at least 21 days before")],
+    [TD("FY2028 Q1 (to 30 Sep 2027)", { bold: true, color: C.accent1 }), TD("IFRS 18", { bold: true }), TD("Expected IFRS 18 headings and required subtotals; reconcile each line for the quarter to 30 Sep 2026; MPM disclosures if an MPM is used (IFRS 18.C4–C5; IAS 34.16A(m))"), TD("30 Oct 2027 (30 days)")],
     [TD("FY2028 Q2 (to 31 Dec 2027)", { bold: true }), TD("IFRS 18"), TD("As Q1; reconcile the quarter and six months to 31 Dec 2026"), TD("29 Feb 2028 (60 days); auditors' limited-scope review")],
     [TD("FY2028 Q3 (to 31 Mar 2028)", { bold: true }), TD("IFRS 18"), TD("As Q1; reconcile the quarter and nine months to 31 Mar 2027"), TD("30 Apr 2028 (30 days)")],
-    [TD("FY2028 annual (to 30 Jun 2028)", { bold: true }), TD("IFRS 18"), TD("Restated FY2027; reconcile each FY2027 line item (IFRS 18.C2–C3)"), TD("AGM by 28 Oct 2028; statements sent 21 days before")],
+    [TD("FY2028 annual (to 30 Jun 2028)", { bold: true }), TD("IFRS 18"), TD("Restated FY2027; reconcile each FY2027 line item (IFRS 18.C2–C3)"), TD("AGM by 28 Oct 2028; statements sent at least 21 days before")],
   ];
   s.addTable(rows, { x: 0.5, y: 1.42, w: 12.33, colW: [2.75, 1.0, 5.68, 2.9], fontSize: 12.5, color: HEX.dk1, rowH: [0.4, 0.62, 0.72, 0.55, 0.55, 0.55], border: BRD, valign: "middle", margin: [0, 0.08, 0, 0.08], objectName: "Reporting table" });
-  card(s, 0.5, 5.05, 12.33, 1.45, C.accent4, "Implication panel");
+  card(s, 0.5, 5.05, 12.33, 1.45, C.accent1, "Implication panel");
   s.addText([
     { text: "Why this matters now: ", options: { bold: true } },
     { text: "the comparatives for the FY2028 quarters are the FY2027 quarters, starting with the quarter to 30 September 2026, which is already reported under IAS 1. Q1 and Q2 FY2027 must be rebuilt on the IFRS 18 basis, and each month from January 2027 closed on both bases.", options: {} },
   ], { x: 0.7, y: 5.1, w: 11.95, h: 1.35, fontSize: 13.5, color: C.background1, valign: "middle", margin: 0, isTextBox: true });
-  src(s, [{ t: "IFRS 18.C2–C5; IAS 34.10, 16A(m) (" + AMD + ")", u: "ifrs18" }, { t: "IAS 8.30–31", u: "ias8" }, { t: "SECP, n.d. (Companies Act 2017, ss. 223, 237)", u: "secp" }, "manual, Table 4 and Step 3"]);
+  src(s, [{ t: "IFRS 18.C2–C3, C4–C5; IAS 34.10, 16A(m)", u: "ifrs18" }, { t: "IAS 8.30–31", u: "ias8" }, { t: "SECP, n.d. (Companies Act 2017, ss. 223, 237)", u: "secp" }, "manual, Table 4 and Step 3"]);
   s.addNotes(
-`[0:45] The quarterly reports switch first. In FY2028 each quarterly report must present the IFRS 18 headings and subtotals, even though the last annual statements were IAS 1, and reconcile each line item for the comparative quarter and year to date (IFRS 18.C4–C5).
+`[0:45] The quarterly reports switch first. In FY2028 each quarterly report must present the IFRS 18 headings Saher expects to use and the required subtotals, even though the last annual statements were IAS 1, and reconcile each line item for the comparative quarter and year to date (IFRS 18.C4–C5).
 
 So the first market-facing IFRS 18 report is the quarter to 30 September 2027, due by 30 October 2027, two days after the FY2027 AGM deadline. Its comparatives start with the quarter to 30 September 2026, already published under IAS 1, which is why the team rebuilds Q1 and Q2 of FY2027 now. The deadlines come from SECP's summary of the Companies Act.`);
 }
@@ -482,7 +484,7 @@ So the first market-facing IFRS 18 report is the quarter to 30 September 2027, d
   const LX = 2.75, LW = 10.08, NM = 23, CW = LW / NM;
   const X = (m) => LX + m * CW;
   const top = 1.38;
-  const fy = [[0, 7, "FY2027 · IAS 1 published", C.accent3], [7, 19, "FY2028 · first IFRS 18 year", C.accent2], [19, 23, "FY2029", C.accent5]];
+  const fy = [[0, 7, "FY2027 · IAS 1 published", C.accent5], [7, 19, "FY2028 · first IFRS 18 year", C.accent2], [19, 23, "FY2029", MGREY]];
   fy.forEach(([a, b, t, c]) => s.addText(t, { x: X(a), y: top, w: (b - a) * CW - 0.02, h: 0.3, fill: { color: c }, color: C.background1, fontSize: 10.5, bold: true, align: "center", valign: "middle", margin: 0, isTextBox: true, objectName: "FY band " + t }));
   const mlab = ["Dec 26", "", "", "Mar 27", "", "", "Jun 27", "", "", "Sep 27", "", "", "Dec 27", "", "", "Mar 28", "", "", "Jun 28", "", "", "Sep 28", ""];
   mlab.forEach((t, m) => { if (t) s.addText(t, { x: X(m) - 0.2, y: top + 0.33, w: CW + 0.4, h: 0.25, fontSize: 10, color: C.accent5, align: "center", margin: 0, isTextBox: true }); });
@@ -495,55 +497,58 @@ So the first market-facing IFRS 18 report is the quarter to 30 September 2027, d
     if (r % 2 === 0) s.addShape(pres.shapes.RECTANGLE, { x: 0.5, y, w: LX - 0.5 + LW, h, fill: { color: HEX.lt2 }, line: { color: HEX.lt2, width: 0 }, objectName: "Row band " + t });
     s.addText(t, { x: 0.6, y, w: 2.05, h, fontSize: 12, bold: true, color: C.accent1, valign: "middle", margin: 0, isTextBox: true });
   });
-  s.addShape(pres.shapes.RECTANGLE, { x: X(1), y: rowTop, w: 3 * CW, h: totalH, fill: { color: HEX.accent4, transparency: 88 }, line: { color: HEX.accent4, width: 0.75, dashType: "dash" }, objectName: "Critical window" });
+  s.addShape(pres.shapes.RECTANGLE, { x: X(1), y: rowTop, w: 3 * CW, h: totalH, fill: { color: HEX.accent3, transparency: 88 }, line: { color: HEX.accent3, width: 0.75, dashType: "dash" }, objectName: "Critical window" });
   const bar = (r, a, b, label, col) => {
     const y = rowY(r) + 0.1;
     s.addText(label, { x: X(a), y, w: (b - a) * CW, h: RH - 0.2, fill: { color: col }, color: C.background1, fontSize: 10.5, bold: true, align: "center", valign: "middle", margin: 0.02, isTextBox: true, shape: pres.shapes.ROUNDED_RECTANGLE, rectRadius: 0.05, objectName: "Bar " + (label || "unlabelled") });
   };
   const dia = (r, m, label, col, side, w) => {
     const y = rowY(r) + RH / 2;
-    s.addShape(pres.shapes.DIAMOND, { x: X(m) - 0.13, y: y - 0.13, w: 0.26, h: 0.26, fill: { color: col }, line: { color: HEX.lt1, width: 1 }, objectName: "Milestone " + label });
+    s.addShape(pres.shapes.DIAMOND, { x: X(m) - 0.13, y: y - 0.13, w: 0.26, h: 0.26, fill: { color: col }, line: { color: HEX.lt1, width: 1 }, objectName: "Milestone " + (typeof label === "string" ? label : "runs") });
     const ww = w || 2.2;
     const x = side === "L" ? X(m) - 0.17 - ww : X(m) + 0.17;
     s.addText(label, { x, y: y - 0.3, w: ww, h: 0.6, fontSize: 11, color: C.text1, align: side === "L" ? "right" : "left", valign: "middle", margin: 0, isTextBox: true });
   };
+  const INT0 = 0;
   const sdia = (m, label, col, x, w, align) => {
     const y = rowY(5) + 0.2;
-    s.addShape(pres.shapes.DIAMOND, { x: X(m) - 0.13, y: y - 0.13, w: 0.26, h: 0.26, fill: { color: col }, line: { color: HEX.lt1, width: 1 }, objectName: "Milestone " + label });
+    const shp = col === STD ? pres.shapes.OVAL : pres.shapes.RECTANGLE;
+    s.addShape(shp, { x: X(m) - 0.12, y: y - 0.12, w: 0.24, h: 0.24, fill: { color: col }, line: { color: HEX.lt1, width: 1 }, objectName: "Milestone " + label });
     s.addText(label, { x, y: y + 0.17, w, h: 0.45, fontSize: 10.5, color: C.text1, align: align || "center", valign: "top", margin: 0, isTextBox: true });
   };
-  const INT = C.accent1, STAT = C.accent4, STD = C.accent2;
+  const INT = C.accent1, STAT = CHAR, STD = C.accent2;
   bar(0, 1, 4, "Policy and J1–J7", INT);
-  dia(0, 4, "31 Mar 2027: Committee approves policy and control design (D4)", INT, "R", 2.55);
-  dia(0, 11, "Oct 2027: Board approves first IFRS 18 quarter", INT, "R", 2.5);
+  dia(0, 4, [{ text: "31 Mar 2027: Committee approves policy; ", options: {} }, { text: "control design if D4 agreed (proposed)", options: { color: PUR, italic: true } }], INT, "R", 2.6);
+  dia(0, 11, "Board approves first IFRS 18 quarter before filing (deadline 30 Oct 2027)", INT, "R", 2.6);
   bar(1, 2, 7, "Lender letter 31 Jan → definitions agreed by 30 Jun 2027", INT);
-  bar(2, 0, 7, "Rebuild Q1–Q2 FY2027 · map accounts by 31 Mar · close Jan–Jun 2027 on both bases", INT);
-  bar(3, 1, 7, "Nature data (Mar) · EBITDA and MPM drafts (Apr) · cash-flow template (Jun)", INT);
+  bar(2, 0, 7, "Rebuild Q1–Q2 FY2027 · map accounts by 31 Mar · close each month Jan–Jun 2027 on both bases", INT);
+  bar(3, 1, 7, "Nature data (Mar) · EBITDA and MPM drafts (Apr) · cash flows (Jun)", INT);
   s.addText("Aug 2027: auditor dry run", { x: X(8) - 2.1, y: rowY(4), w: 1.95, h: RH, fontSize: 11, color: C.text1, align: "right", valign: "middle", margin: 0, isTextBox: true });
   bar(4, 8, 9, "", INT);
   dia(4, 10, "Sep 2027: preview to analysts and lender", INT, "R", 2.8);
   sdia(7, "1 Jul 2027: first IFRS 18 year begins", STD, X(7) - 0.8, 1.6);
-  sdia(11, "28 Oct: FY2027 AGM deadline · 30 Oct: Q1 filed", STAT, X(11) - 0.8, 1.6);
-  sdia(15, "29 Feb 2028: Q2 filed", STAT, X(15) - 0.42, 0.84);
-  sdia(17, "30 Apr 2028: Q3 filed", STAT, X(17) - 0.42, 0.84);
+  sdia(11, "28 Oct: FY2027 AGM deadline · 30 Oct: Q1 due", STAT, X(11) - 0.8, 1.6);
+  sdia(15, "29 Feb 2028: Q2 due", STAT, X(15) - 0.42, 0.84);
+  sdia(17, "30 Apr 2028: Q3 due", STAT, X(17) - 0.42, 0.84);
   sdia(19, "30 Jun 2028: year end", STD, X(19) - 0.42, 0.84);
   sdia(23, "AGM by 28 Oct 2028", STAT, X(23) - 1.15, 1.1, "right");
   s.addShape(pres.shapes.LINE, { x: X(0.5), y: top + 0.6, w: 0, h: totalH + 0.02, line: { color: HEX.dk1, width: 1.25, dashType: "sysDot" }, objectName: "Today marker" });
   const ly = rowTop + totalH + 0.04;
   s.addText([
-    { text: "◆ ", options: { color: C.accent1 } }, { text: "internal target (CFO paper)    " },
-    { text: "◆ ", options: { color: C.accent4 } }, { text: "statutory deadline (Companies Act, via SECP)    " },
-    { text: "◆ ", options: { color: C.accent2 } }, { text: "period set by IFRS 18    " },
-    { text: "┆ ", options: { color: C.text1 } }, { text: "today (15 Dec 2026)    " },
-    { text: "▒ ", options: { color: C.accent4 } }, { text: "critical window" },
+    { text: "◆ ", options: { color: C.accent1 } }, { text: "CFO paper target   " },
+    { text: "■ ", options: { color: CHAR } }, { text: "statutory deadline (SECP)   " },
+    { text: "● ", options: { color: C.accent2 } }, { text: "IFRS 18 period   " },
+    { text: "purple italic", options: { color: PUR, italic: true } }, { text: ": proposed addition   " },
+    { text: "┆ ", options: { color: C.text1 } }, { text: "today   " },
+    { text: "▒ ", options: { color: C.accent3 } }, { text: "critical window (Jan–Mar 2027)" },
   ], { x: 0.5, y: ly, w: 12.33, h: 0.3, fontSize: 10.5, color: C.text1, margin: 0, isTextBox: true });
-  src(s, [{ t: "IFRS 18.C1–C5", u: "ifrs18" }, { t: "SECP, n.d. (ss. 223, 237)", u: "secp" }, "internal dates: CFO paper, section 7 (recommendations 1–9); manual, Tables 4–5"]);
+  src(s, [{ t: "IFRS 18.C1, C4–C5", u: "ifrs18" }, { t: "SECP, n.d. (ss. 223, 237)", u: "secp" }, "internal dates: CFO paper, section 7 (recommendations 1–9); manual, Tables 4–5"]);
   s.addNotes(
-`[1:15] The plan to scale, by workstream. Navy diamonds and bars are internal targets from the CFO paper; red diamonds are statutory filing deadlines; teal are periods fixed by IFRS 18.
+`[1:15] The plan to scale, by workstream. Navy diamonds and bars are targets from the CFO paper; charcoal squares are statutory filing deadlines; teal circles are periods fixed by IFRS 18. Purple italic text is a proposed addition: the control design comes with the policy only if the Committee agrees resolution D4.
 
 The shaded band, January to March 2027, is the critical window. In those three months the policy comes to this Committee, the chart of accounts is mapped, the lender letter goes out, and the data for the nature-of-expense note is gathered, while the team closes every month on both bases. If 31 March slips, dual capture runs on a provisional mapping and January to March must be re-run.
 
-After that, the auditor dry run in August 2027 is the main quality gate before the first IFRS 18 quarter is filed on 30 October 2027.`);
+After that, the auditor dry run in August 2027 is the main quality gate before the first IFRS 18 quarterly report, which the Board approves before filing; the filing deadline is 30 October 2027.`);
 }
 
 // =========================================================
@@ -554,7 +559,7 @@ pres.addSection({ title: "Risks and decisions" });
   chips(s, ["added", "cond"]);
   // heat map
   const gx = 1.15, gy = 1.75, cs = 1.18;
-  s.addText("Likelihood ↓   Impact →", { x: 0.5, y: gy - 0.33, w: 4.2, h: 0.28, fontSize: 11, bold: true, color: C.accent1, margin: 0, isTextBox: true });
+  s.addText("Rows: likelihood (high at top) · Columns: impact (high at right)", { x: 0.5, y: gy - 0.33, w: 4.35, h: 0.28, fontSize: 11, bold: true, color: C.accent1, margin: 0, isTextBox: true });
   const heat = [["F3E3C7", "E9B9B4", "D98A8F"], ["E7EFF3", "F3E3C7", "E9B9B4"], ["DDEBE5", "E7EFF3", "F3E3C7"]];
   ["High", "Medium", "Low"].forEach((l, r) => {
     s.addText(l, { x: gx - 0.62, y: gy + r * cs, w: 0.58, h: cs, fontSize: 10.5, color: C.accent5, align: "right", valign: "middle", margin: 0, isTextBox: true });
@@ -567,22 +572,22 @@ pres.addSection({ title: "Risks and decisions" });
   Object.keys(place).map(Number).forEach((k) => {
     const [r, c] = place[k]; const key = r + "-" + c; const n = cellCount[key] = (cellCount[key] || 0) + 1;
     const ox = ((n - 1) % 2) * 0.48 + 0.14, oy = Math.floor((n - 1) / 2) * 0.4 + 0.12;
-    s.addText("R" + k, { x: gx + c * cs + ox, y: gy + r * cs + oy, w: 0.42, h: 0.34, fill: { color: [1, 2, 6].includes(k) ? C.accent4 : C.accent1 }, color: C.background1, fontSize: 10.5, bold: true, align: "center", valign: "middle", margin: 0, isTextBox: true, shape: pres.shapes.OVAL });
+    s.addText("R" + k, { x: gx + c * cs + ox, y: gy + r * cs + oy, w: 0.42, h: 0.34, fill: { color: [1, 2, 6].includes(k) ? C.accent4 : [3, 7].includes(k) ? C.accent5 : C.accent3 }, color: C.background1, fontSize: 10.5, bold: true, align: "center", valign: "middle", margin: 0, isTextBox: true, shape: pres.shapes.OVAL });
   });
-  s.addText("Proposed ratings: a management judgement, not in the CFO paper or manual; for the Committee to confirm.", { x: 0.5, y: gy + 3 * cs + 0.38, w: 4.3, h: 0.55, fontSize: 10.5, italic: true, color: C.accent4, valign: "top", margin: 0, isTextBox: true });
+  s.addText([{ text: "● ", options: { color: C.accent4 } }, { text: "high   " }, { text: "● ", options: { color: C.accent3 } }, { text: "medium   " }, { text: "● ", options: { color: C.accent5 } }, { text: "low", options: { breakLine: true } }, { text: "Proposed ratings (purple tag): a management judgement, not in the CFO paper or manual; for the Committee to confirm.", options: { color: PUR, italic: true } }], { x: 0.5, y: gy + 3 * cs + 0.32, w: 4.35, h: 0.75, fontSize: 10.5, color: C.text1, valign: "top", margin: 0, isTextBox: true });
   const rows = [
     [TH("#"), TH("Risk and why it matters"), TH("Mitigation · owner · date")],
     [TD("R1", { bold: true, color: C.accent4 }), TD("Covenant definition unseen: headroom 505 → 325 if floating (conditional, J6)"), TD("Lender letter 31 Jan; agreed 30 Jun 2027 · CFO, Treasurer")],
-    [TD("R2", { bold: true, color: C.accent4 }), TD("FY2027 not captured on both bases, or ERP and team capacity short: no comparatives (IFRS 18.C3, C5)"), TD("Rebuild Q1–Q2; dual close Jan–Jun 2027; monthly tie-outs · FC, ERP")],
-    [TD("R6", { bold: true, color: C.accent4 }), TD("First IFRS 18 quarter due 30 Oct 2027, two days after the FY2027 AGM deadline"), TD("Auditor dry run Aug 2027; Board approval · CFO, FC")],
-    [TD("R4"), TD("Lower operating profit and EBITDA misread, or IAS 1 figures reused against restated comparatives (IFRS 18.C2)"), TD("Re-base EBITDA; MPM note 30 Apr; preview Sep 2027 · CFO, IR")],
+    [TD("R2", { bold: true, color: C.accent4 }), TD("FY2027 not captured on both bases, or ERP system and team capacity short: no comparatives (IFRS 18.C3, C5)"), TD("Rebuild Q1–Q2; close each month Jan–Jun 2027 on both bases; monthly tie-outs · Financial Controller, ERP team")],
+    [TD("R6", { bold: true, color: C.accent4 }), TD("First IFRS 18 quarter due 30 Oct 2027, two days after the FY2027 AGM deadline"), TD("Auditor dry run Aug 2027; Board approval before filing · CFO, Financial Controller")],
+    [TD("R4"), TD("Lower operating profit and EBITDA misread, or IAS 1 figures reused against restated comparatives (IFRS 18.C2)"), TD("Re-base EBITDA; MPM note draft by 30 Apr 2027; preview Sep 2027 · CFO, Investor Relations")],
     [TD("R5"), TD("Nature-note data missing: depreciation and employee benefits split (IFRS 18.83)"), TD("Cost-centre analysis 31 Mar 2027 · Costing / FP&A")],
-    [TD("R8"), TD("Control design (manual K1–K10) not yet approved"), TD("Bring with the policy by 31 Mar 2027 (D4) · FC")],
-    [TD("R3"), TD("Part of the 450 tax is a levy: operating profit and PBT fall (J7); IASB exposure draft pending"), TD("Tax split 31 Mar 2027; monitor the draft · FC")],
+    [TD("R8"), TD("Control design (manual K1–K10) not yet approved"), TD("Bring with the policy by 31 Mar 2027 if D4 agreed (proposed) · Financial Controller")],
+    [TD("R3"), TD("Part of the 450 tax is a levy: operating profit and profit before tax fall (conditional, J7); IASB exposure draft pending"), TD("Tax split 31 Mar 2027; monitor the draft · Financial Controller")],
     [TD("R7"), TD("Auditors disagree with J1–J7 late in the process"), TD("Share J1–J7 and the log at the Aug 2027 dry run · CFO")],
   ];
-  s.addTable(rows, { x: 4.95, y: 1.42, w: 7.88, colW: [0.48, 4.3, 3.1], fontSize: 12, color: HEX.dk1, rowH: [0.36, 0.56, 0.62, 0.56, 0.62, 0.56, 0.5, 0.56, 0.5], border: BRD, valign: "middle", margin: [0, 0.06, 0, 0.06], objectName: "Risk table" });
-  src(s, [{ t: "IFRS 18.C2–C5, 83", u: "ifrs18" }, { t: "ICAP, 2024, pp. 5, 8", u: "icap24" }, { t: "IASB, 2026, pp. 9, 11", u: "ed" }, "CFO paper, sections 5–7; manual, Tables 5–8"]);
+  s.addTable(rows, { x: 4.95, y: 1.42, w: 7.88, colW: [0.48, 4.05, 3.35], fontSize: 11.5, color: HEX.dk1, rowH: [0.36, 0.56, 0.62, 0.56, 0.62, 0.56, 0.5, 0.56, 0.5], border: BRD, valign: "middle", margin: [0, 0.06, 0, 0.06], objectName: "Risk table" });
+  src(s, [{ t: "IFRS 18.C2, C3, C4–C5, 83", u: "ifrs18" }, { t: "ICAP, 2024, pp. 5, 8", u: "icap24" }, { t: "IASB, 2026, pp. 9, 11", u: "ed" }, "CFO paper, sections 5–7; manual, Tables 5–8"]);
   s.addNotes(
 `[1:15] Eight risks. The ratings on the left are a proposal from management for the Committee to confirm; they are not in the CFO paper or manual.
 
@@ -597,11 +602,11 @@ The others are medium or low: investor messaging, the nature-of-expense data, un
   const s = content("Resolutions for the Committee", "Risks and decisions");
   chips(s, ["verified", "added"]);
   const res = [
-    ["D1", "APPROVE IN PRINCIPLE", "The IFRS 18 category mapping (CFO paper, Table 4.1) and judgements J1–J7 as the basis for FY2027 dual capture, with formal approval of the signed policy by 31 March 2027.", "CFO paper, rec. 1 (approval by the Committee). \"In principle\" now is a proposed addition.", C.accent2, true],
-    ["D2", "ENDORSE", "The implementation plan, owners and dates in recommendations 1–9, including the auditor dry run (Aug 2027) and Board approval of the first IFRS 18 quarter.", "CFO paper, section 7", C.accent2, false],
-    ["D3", "REQUIRE", "The lender's reply on the covenant's EBITDA and finance-cost definitions (letter by 31 Jan 2027) to be reported to the Committee before its March 2027 meeting.", "Proposed addition; letter from CFO paper, rec. 4", C.accent4, true],
-    ["D4", "REQUIRE", "Management to present the control design (manual, Tables 6–7, K1–K10) for approval with the classification policy by 31 March 2027.", "Proposed addition; manual says the design is unapproved", C.accent4, true],
-    ["D5", "REQUIRE", "A progress report against the timetable at each Committee meeting until the first IFRS 18 quarterly report is approved.", "Proposed addition", C.accent4, true],
+    ["D1", "APPROVE IN PRINCIPLE", "The IFRS 18 category mapping (CFO paper, Table 4.1) and judgements J1–J7 as the basis for FY2027 dual capture, with formal approval of the signed policy by 31 March 2027.", "CFO paper, rec. 1 (approval by the Committee). \"In principle\" now is a proposed addition.", C.accent1, true],
+    ["D2", "ENDORSE", "The implementation plan, owners and dates in recommendations 1–9, including the auditor dry run (Aug 2027) and Board approval of the first IFRS 18 quarter.", "CFO paper, section 7", C.accent1, false],
+    ["D3", "REQUIRE", "The lender's reply on the covenant's EBITDA and finance-cost definitions (letter by 31 Jan 2027) to be reported to the Committee before its March 2027 meeting.", "Proposed addition; letter from CFO paper, rec. 4", PUR, true],
+    ["D4", "REQUIRE", "Management to present the control design (manual, Tables 6–7, K1–K10) for approval with the classification policy by 31 March 2027.", "Proposed addition; manual says the design is unapproved", PUR, true],
+    ["D5", "REQUIRE", "A progress report against the timetable at each Committee meeting until the first IFRS 18 quarterly report is approved.", "Proposed addition", PUR, true],
   ];
   res.forEach((r, i) => {
     const y = 1.42 + i * 0.95;
@@ -609,13 +614,13 @@ The others are medium or low: investor messaging, the nature-of-expense data, un
     s.addText(r[0], { x: 0.62, y: y + 0.14, w: 0.6, h: 0.6, fill: { color: r[4] }, color: C.background1, bold: true, fontSize: 15, align: "center", valign: "middle", margin: 0, isTextBox: true, shape: pres.shapes.OVAL });
     s.addText(r[1], { x: 1.35, y, w: 2.1, h: 0.85, fontSize: 12.5, bold: true, color: r[4], valign: "middle", margin: 0, isTextBox: true });
     s.addText(r[2], { x: 3.45, y, w: 6.35, h: 0.85, fontSize: 12.5, color: C.text1, valign: "middle", margin: 0, isTextBox: true });
-    s.addText(r[3], { x: 9.95, y, w: 2.75, h: 0.85, fontSize: 10.5, italic: true, color: r[5] ? C.accent4 : C.accent2, valign: "middle", margin: 0, isTextBox: true });
+    s.addText(r[3], { x: 9.95, y, w: 2.75, h: 0.85, fontSize: 10.5, italic: true, color: r[5] ? PUR : C.accent1, valign: "middle", margin: 0, isTextBox: true });
   });
-  s.addText([{ text: "Not for decision today: ", options: { bold: true, color: C.accent1 } }, { text: "the CFO's own decisions (lender letter, EBITDA re-base and label J5, MPM note by 30 April 2027) and the Board's approval of the first IFRS 18 quarterly report (by 30 October 2027).", options: { color: C.text1 } }],
+  s.addText([{ text: "Not for decision today: ", options: { bold: true, color: C.accent1 } }, { text: "the CFO's own decisions (lender letter by 31 January 2027; EBITDA re-based to the IFRS 18 basis; MPM note draft by 30 April 2027) and the Board's approval of the first IFRS 18 quarterly report before filing (deadline 30 October 2027).", options: { color: C.text1 } }],
     { x: 0.5, y: 6.12, w: 12.33, h: 0.5, fontSize: 11.5, valign: "middle", margin: 0, isTextBox: true });
   src(s, [{ t: "CFO paper, sections 1, 6 and 7", u: "repo" }, "manual, Tables 6–7 and \"Could not verify\""]);
   s.addNotes(
-`[1:30] These are the resolutions. Teal ones come from the CFO paper; red ones are additions this deck proposes for the Committee's oversight.
+`[1:30] These are the resolutions. Navy ones come from the CFO paper; purple ones are additions this deck proposes for the Committee's oversight.
 
 D1: approve in principle the category mapping and judgements J1 to J7, so that dual capture from January uses an agreed mapping. The paper's recommendation is for the Committee to approve the signed policy by 31 March 2027; that remains the formal approval.
 
@@ -641,7 +646,7 @@ Discussion and questions.`);
     { text: "Now: rebuild Q1 and Q2 FY2027 on the IFRS 18 basis", options: { bullet: true, breakLine: true } },
     { text: "From January 2027: close each month on both bases", options: { bullet: true, breakLine: true } },
     { text: "31 Jan 2027: lender letter on covenant definitions", options: { bullet: true, breakLine: true } },
-    { text: "31 Mar 2027: policy, J1–J7 and control design to the Committee; accounts mapped", options: { bullet: true, breakLine: true } },
+    { text: "31 Mar 2027: policy and J1–J7 to the Committee (with the control design if D4 is agreed); accounts mapped", options: { bullet: true, breakLine: true } },
     { text: "31 Mar 2027: tax split, deposit and T-bill terms, cost-centre analysis", options: { bullet: true } },
   ], { x: 0.75, y: 2.15, w: 5.15, h: 4.2, fontSize: 16, color: C.background1, valign: "top", margin: 0, paraSpaceAfter: 8, isTextBox: true });
   const items = [
@@ -680,7 +685,7 @@ pres.addSection({ title: "Appendix" });
     [TD("Administrative expenses"), TD("(620)", R), TD("(620)", R), TD("Operating")],
     [TD("Other income → scrap sales; gain on disposal of vehicles"), TD("310", R), TD("100; 30", R), TD("Operating")],
     [TD("Other expenses → WPPF and WWF; exchange loss"), TD("(95)", R), TD("(70); (25)", R), TD("Operating")],
-    [TD("Operating profit", hl), TD("1,845", Object.assign({}, R, hl)), TD("1,665", Object.assign({ color: C.accent4 }, R, hl)), TD("", hl)],
+    [TD("Operating profit", hl), TD("1,845", Object.assign({}, R, hl)), TD("1,665", Object.assign({ color: C.accent1 }, R, hl)), TD("", hl)],
     [TD("Share of profit of associate"), TD("75 (below finance costs)", R), TD("75", R), TD("Investing")],
     [TD("Profit on bank deposits and T-bills"), TD("in other income", R), TD("140", R), TD("Investing")],
     [TD("Dividends from listed shares"), TD("in other income", R), TD("40", R), TD("Investing")],
@@ -691,17 +696,17 @@ pres.addSection({ title: "Appendix" });
     [TD("Profit for the year", shade()), TD("1,060", shade(R)), TD("1,060", shade(R)), TD("Unchanged", shade())],
   ];
   s.addTable(rows, { x: 0.5, y: 1.42, w: 12.33, colW: [5.6, 2.45, 2.18, 2.1], fontSize: 12.5, color: HEX.dk1, rowH: 0.345, border: BRD, valign: "middle", margin: [0, 0.08, 0, 0.08], objectName: "IAS 1 vs IFRS 18 table" });
-  src(s, [{ t: "IFRS 18.24, 41–42, 53–55, 59–61, 69–72, 118(e), B25–B26", u: "ifrs18" }, "figures: CFO paper, section 4.2; manual, Tables 14–15"]);
+  src(s, [{ t: "IFRS 18.24, 41–42, 53–54, 59–61, 69–72, 118(e), B25–B26", u: "ifrs18" }, "figures: CFO paper, section 4.2; manual, Tables 14–15"]);
   s.addNotes(`Appendix, not presented. Full FY2026 statement on both bases, from CFO paper section 4.2 and manual Tables 14–15. Mixed lines are split (IFRS 18.41–42); the new required subtotal is profit before financing and income taxes (IFRS 18.69); profit before taxation is kept as an additional subtotal (IFRS 18.24, 118(e)).`);
 }
 {
   const s = content("A2. Judgements J1–J7 for approval with the classification policy", "Appendix");
   chips(s, ["assume"]);
   const js = [
-    ["J1", "WPPF and WWF (70) are operating: not IAS 12 tax, so they default to operating", "IFRS 18.52, 67; ICAP, 2024, p. 9"],
+    ["J1", "WPPF and WWF (70) are operating: IFRS 18 is silent on these charges; not being IAS 12 tax, they default to operating", "IFRS 18.52, 67; ICAP, 2024, p. 9"],
     ["J2", "Exchange loss on the supplier payable (25) is operating: it follows the purchase", "IFRS 18.B53(a), B65, B67"],
     ["J3", "Bank deposit and T-bill income (140) is investing either way; only the route depends on cash-equivalent status", "IFRS 18.53(b), B39 or 53(c), B46(a), B47(a)"],
-    ["J4", "Scrap sales stay outside revenue (operating); vehicle gain shown separately; 25% used as an illustrative statutory rate", "IFRS 18.52, B141(a)"],
+    ["J4", "Scrap sales stay outside revenue and are operating either way (IFRS 15 status not assessed); vehicle gain shown separately; 25% used as an illustrative statutory rate", "IFRS 18.52, B141(a)"],
     ["J5", "EBITDA label: \"Operating profit before depreciation and amortisation (EBITDA)\"", "IFRS 18.43, 118(b)"],
     ["J6", "Covenant follows published accounts (floating), with finance costs of 410 including lease interest", "Loan agreement not seen"],
     ["J7", "All taxation (450) is IAS 12 tax; any levy would move to operating. IASB exposure draft to be monitored", "IFRS 18.52, 67; ICAP, 2024, pp. 5, 8; IASB, 2026, pp. 9, 11"],
@@ -717,7 +722,7 @@ pres.addSection({ title: "Appendix" });
   card(s, 6.75, 5.02, 6.05, 1.48, C.accent1, "Judgement note");
   s.addText([{ text: "Why these are judgements: ", options: { bold: true, color: C.accent6 } }, { text: "IFRS 18 does not settle these points outright. J6 and J7 (amber) depend on facts not yet seen: the loan agreement and the tax computation.", options: { color: C.background1 } }],
     { x: 6.95, y: 5.12, w: 5.7, h: 1.3, fontSize: 12.5, valign: "middle", margin: 0, isTextBox: true });
-  src(s, [{ t: "IFRS 18.43, 52–53, 67, 118(b), B39, B46–B47, B53, B65, B67, B141(a)", u: "ifrs18" }, { t: "ICAP, 2024, pp. 5, 8, 9", u: "icap24" }, { t: "IASB, 2026, pp. 9, 11", u: "ed" }, "CFO paper, section 6"]);
+  src(s, [{ t: "IFRS 18.43, 52, 53(b)–(c), 67, 118(b), B39, B46(a), B47(a), B53(a), B65, B67, B141(a)", u: "ifrs18" }, { t: "ICAP, 2024, pp. 5, 8, 9", u: "icap24" }, { t: "IASB, 2026, pp. 9, 11", u: "ed" }, "CFO paper, section 6"]);
   s.addNotes(`Appendix, not presented. The seven judgements in section 6 of the CFO paper, repeated without change, for resolution D1.`);
 }
 {
@@ -741,7 +746,7 @@ pres.addSection({ title: "Appendix" });
       { text: r[1] + "  ·  " + U[r[2]].replace(/^https?:\/\//, "").slice(0, 90) + (U[r[2]].length > 98 ? "…" : ""), options: { color: C.accent5, fontSize: 10.5 } },
     ], { x: 0.5, y, w: 12.33, h: 0.54, fontSize: 12, valign: "top", margin: 0, isTextBox: true });
   });
-  s.addText("Every title is a link. Style: standards by paragraph (e.g. IFRS 18.69); IAS 7 and IAS 34 paragraphs as amended by IFRS 18, Appendix D; other sources by page. All cited paragraphs and pages were checked against the source texts on 15 December 2026.", { x: 0.5, y: 6.48, w: 12.33, h: 0.5, fontSize: 10.5, italic: true, color: C.accent5, margin: 0, isTextBox: true });
+  s.addText("Every title is a link. Style as in the CFO paper: standards by paragraph (e.g. IFRS 18.69); IAS 7, IAS 8 and IAS 34 paragraphs are as amended by IFRS 18, Appendix D; other sources by page. All cited paragraphs and pages were checked against the source texts on 15 December 2026. Abbreviations: CFO chief financial officer; ERP enterprise resource planning (system); FP&A financial planning and analysis; MPM management-defined performance measure; WPPF and WWF Workers' Profit Participation Fund and Workers' Welfare Fund; S.R.O. Statutory Regulatory Order.", { x: 0.5, y: 6.42, w: 12.33, h: 0.62, fontSize: 10.5, italic: true, color: C.accent5, margin: 0, isTextBox: true });
   s.addNotes(`Appendix, not presented. Every title is a link; paragraph and page references are on each slide's source line. The IFRS 18 links go to the IFRS Foundation's 2026 issued HTML text, which opens without a login; the standard page is listed separately.`);
 }
 
