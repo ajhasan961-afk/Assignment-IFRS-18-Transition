@@ -120,7 +120,7 @@ pres.addSection({ title: "Opening" });
   const s = pres.addSlide({ masterName: "TITLE_DARK", sectionTitle: "Opening" });
   s.addText("IFRS 18 transition: decisions for the Audit Committee", { placeholder: "title" });
   s.addText([
-    { text: "20-minute item: about 13 minutes of presentation, 7 minutes for discussion and resolutions", options: { breakLine: true } },
+    { text: "20-minute item: about 13½ minutes of presentation and 6½ minutes for discussion and resolutions", options: { breakLine: true } },
     { text: "Position at 15 December 2026  ·  Rs million  ·  Saher Distributors Limited is fictional; figures come from the assignment facts", options: { breakLine: true } },
     { text: "Source documents: approved CFO paper (14 December 2026) and transition manual (15 December 2026)", options: {} },
   ], { placeholder: "body" });
@@ -130,9 +130,9 @@ pres.addSection({ title: "Opening" });
     s.addText(CHIP[k].label, { x: 0.8 + (i % 4) * 2.95, y: 5.95 + Math.floor(i / 4) * 0.42, w: 2.8, h: 0.32, fontSize: 10, bold: true, color: CHIP[k].col, fill: { color: "FFFFFF" }, line: { color: CHIP[k].col, width: 1.25, dashType: CHIP[k].dash ? "dash" : "solid" }, align: "center", valign: "middle", margin: 0, isTextBox: true, shape: pres.shapes.ROUNDED_RECTANGLE, rectRadius: 0.08 });
   });
   s.addNotes(
-`[0:30] This item asks the Committee for decisions on the IFRS 18 transition. I will take about 13 minutes and leave 7 for discussion and the resolutions on slide 12.
+`[0:30] This item asks the Committee for decisions on the IFRS 18 transition. I will take about 13½ minutes and leave about 6½ for discussion and the resolutions on slide 12.
 
-How to read the slides: the tag in the top-right corner says what kind of content the slide holds. SOURCED: rests on the standard or regulator text cited at the foot of the slide. ILLUSTRATIVE: FY2026 figures standing in for FY2027, which do not exist yet. ASSUMPTION / JUDGEMENT: awaiting approval. CONDITIONAL SCENARIO: depends on a fact not yet confirmed. INTERNAL TARGETS: management dates from the CFO paper. PROPOSED ADDITION: something this deck proposes that is not in the CFO paper or manual. Slides 13 onwards are an appendix and will not be presented.`);
+How to read the slides: the tag in the top-right corner says what kind of content the slide holds. SOURCED: rests on the standard or regulator text cited at the foot of the slide. ILLUSTRATIVE: FY2026 figures standing in for FY2027, which do not exist yet. ASSUMPTION / JUDGEMENT: awaiting approval. CONDITIONAL SCENARIO: depends on a fact not yet confirmed. INTERNAL TARGETS: management dates from the CFO paper. PROPOSED ADDITION: something this deck proposes that is not in the CFO paper or manual. Slides 14 to 16 (A1 to A3) are an appendix and will not be presented.`);
 }
 
 // =========================================================
@@ -522,7 +522,7 @@ So the first market-facing IFRS 18 report is the quarter to 30 September 2027, d
   dia(0, 11, "Board approves first IFRS 18 quarter before filing (deadline 30 Oct 2027)", INT, "R", 2.6);
   bar(1, 2, 7, "Lender letter 31 Jan → definitions agreed by 30 Jun 2027", INT);
   bar(2, 0, 7, "Rebuild Q1–Q2 FY2027 · map accounts by 31 Mar · close each month Jan–Jun 2027 on both bases", INT);
-  bar(3, 1, 7, "Nature data (Mar) · EBITDA and MPM drafts (Apr) · cash flows (Jun)", INT);
+  bar(3, 1, 7, "Nature data (Mar) · EBITDA and MPM drafts (Apr) · cash flow statement (Jun)", INT);
   s.addText("Aug 2027: auditor dry run", { x: X(8) - 2.1, y: rowY(4), w: 1.95, h: RH, fontSize: 11, color: C.text1, align: "right", valign: "middle", margin: 0, isTextBox: true });
   bar(4, 8, 9, "", INT);
   dia(4, 10, "Sep 2027: preview to analysts and lender", INT, "R", 2.8);
@@ -604,7 +604,7 @@ The others are medium or low: investor messaging, the nature-of-expense data, un
   const res = [
     ["D1", "APPROVE IN PRINCIPLE", "The IFRS 18 category mapping (CFO paper, Table 4.1) and judgements J1–J7 as the basis for FY2027 dual capture, with formal approval of the signed policy by 31 March 2027.", "CFO paper, rec. 1 (approval by the Committee). \"In principle\" now is a proposed addition.", C.accent1, true],
     ["D2", "ENDORSE", "The implementation plan, owners and dates in recommendations 1–9, including the auditor dry run (Aug 2027) and Board approval of the first IFRS 18 quarter.", "CFO paper, section 7", C.accent1, false],
-    ["D3", "REQUIRE", "The lender's reply on the covenant's EBITDA and finance-cost definitions (letter by 31 Jan 2027) to be reported to the Committee before its March 2027 meeting.", "Proposed addition; letter from CFO paper, rec. 4", PUR, true],
+    ["D3", "REQUIRE", "The lender's reply on the covenant's EBITDA and finance-cost definitions (letter by 31 Jan 2027) to be reported to the Committee before its March 2027 meeting.", "Proposed addition; letter: CFO paper, rec. 4", PUR, true],
     ["D4", "REQUIRE", "Management to present the control design (manual, Tables 6–7, K1–K10) for approval with the classification policy by 31 March 2027.", "Proposed addition; manual says the design is unapproved", PUR, true],
     ["D5", "REQUIRE", "A progress report against the timetable at each Committee meeting until the first IFRS 18 quarterly report is approved.", "Proposed addition", PUR, true],
   ];
