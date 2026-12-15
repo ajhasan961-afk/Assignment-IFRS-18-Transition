@@ -1,0 +1,354 @@
+Review of IFRS 18 Transition Manual — Saher Distributors Limited
+1. Executive assessment
+I have reviewed the following three documents:
+- ifrs18-manual.md — the draft transition manual.
+- manual-brief.txt — the assignment requirements, constraints, pass-or-fail checks and grading criteria.
+- ifrs18-paper(1).md — the CFO paper against which the manual must be consistent.
+I have also independently checked the calculations and consulted external accounting and regulatory sources.
+
+Overall assessment: The manual is well structured, comprehensive and substantially consistent with the CFO paper. Its 16 implementation steps, 27 numbered tables, internal controls, responsibility assignments and worked examples make it considerably more useful than a purely theoretical IFRS 18 document.
+
+However, I would not recommend submitting it in its present form. Certain technical interpretations, internal inconsistencies, citation issues and departures from the brief need to be addressed to achieve the required score of at least 9.5/10 in every graded area.
+
+Neither the manual nor the CFO paper has been rewritten or modified.
+2. Preliminary grading against the brief
+Usability
+
+8.2/10
+
+
+
+
+Consistency with CFO paper
+
+8.5/10
+
+
+
+
+Completeness
+
+8.7/10
+
+
+
+
+Citations and references
+
+8.0/10
+
+
+
+
+Clarity
+
+8.8/10
+
+
+
+
+
+Indicative overall score8.44/10
+
+Required in every area9.50/10
+
+
+
+These are my indicative review scores, not official ICAP marks. The brief requires each individual area to achieve 9.5 or above, rather than merely achieving that overall average. 
+manual-brief.txt
+
+3. Pass-or-fail checks
+#	Mandatory requirement	Result	Review finding
+1	Every figure, term, category and cited paragraph agrees with the CFO paper	Fail	Additional quarterly figures, assumptions and procedural inconsistencies
+2	Every technical statement has a valid pinpoint citation	Fail	Incorrect and incomplete paragraph references
+3	Complete line-item mapping with correct totals	Provisional pass	Agrees with the CFO paper; original Saher facts file not separately available
+4	Complete transition timetable	Pass	Correct reporting periods, although filing deadlines require improvement
+5	Cash flow changes supported by worked figures	Pass	All four required cash flow items and section movements are correct
+6	Word count, checklist, glossary, references and final section	Fail	Word count appears acceptable, but the prescribed final section is not last
+
+The strict acceptance criteria have therefore not yet been met.
+4. Detailed review findings
+A. High-severity findings
+These issues could result in incorrect financial reporting, failure of an assignment requirement or inappropriate implementation instructions.
+Ref.	Problem	Evidence and location	Severity	Suggested fix
+H01	Illustrative figures could be used as actual figures	Step 15 instructs the team to present restated FY2027 EBITDA of 1,965, which is actually the FY2026 illustrative amount. The same problem appears in the Step 9 checklist.	High	Require actual FY2027 EBITDA from the dual-basis files. Keep 1,965 strictly as a worked example.
+H02	Quarterly figures introduced without established approval	Tables 23–25 divide FY2026 figures into four equal quarters. Even the one-off vehicle disposal gain is spread equally. These figures do not appear in the CFO paper.	High	Obtain express approval for this illustrative methodology or use blank quarterly templates with calculation instructions.
+H03	Annual reconciliation omits important subtotals	Table 15 omits gross profit, operating profit, profit before financing and income taxes, and profit before taxation. The same issue exists in Table 23.	High	Include these subtotals in the reconciliation so that the most significant presentation changes are visible. Exclude subtotals from the movement-column control total to avoid double counting.
+H04	Incorrect sequence in the classification decision table	Table 9 considers IAS 12 income taxes before discontinued operations. IFRS 18.B29 establishes that discontinued operations take precedence over the other four categories.	High	Test discontinued operations first, including their attributable tax, then the income taxes category.
+H05	MPM identification procedure is incomplete	Step 10 instructs the team to stop if no written materials contain Adjusted profit after tax. It does not require a search for other potential MPMs, including legacy EBITDA.	High	Require a comprehensive review of relevant public communications and all non-IFRS performance subtotals before concluding that no MPM exists.
+H06	Incomplete instructions when an MPM changes	Step 10.4 addresses changes in definition only. IFRS 18.124 also covers additions, cessations and changes in the method of determining tax effects.	High	Cover all four circumstances, their effects, reasons and comparative restatement requirements.
+H07	EBITDA calculation could include inappropriate amounts	Step 9.1 instructs the team to add back depreciation, amortisation and any IAS 36 impairments, without expressly restricting them to amounts included in operating profit.	High	Add back only relevant amounts included in operating profit, net of applicable reversals. Reconcile capitalised and non-operating amounts separately.
+H08	Statutory reporting deadlines omitted	Table 4 and Step 13 leave all quarterly issue dates to Saher's reporting calendar. Pakistani listed companies are subject to statutory reporting deadlines.	High	Incorporate the applicable Companies Act 2017 requirements, including the half-year limited-scope auditor review, after confirming regulatory applicability.
+H09	Potential double adjustment of foreign exchange loss in cash flows	Step 12.2 instructs the team to add back the unpaid portion of the Rs 25 million exchange loss while also adjusting operating payables.	High	Explain how unrealised exchange differences are eliminated from working-capital movements so that the same amount is not adjusted twice.
+H10	Incomplete classification rules for future accounts	Table 9 does not adequately cover interest on non-financing liabilities, interest-rate-related measurement changes, derivatives, hedging instruments and related foreign exchange differences.	High	Extend the decision table or create an explicit exception and escalation procedure referencing IFRS 18.59–66 and B65–B76.
+H11	Incorrect exception to the profit reconciliation control	Step 5.5 appears to allow both profit before tax and profit for the year to differ if taxation includes a levy. A pure reclassification does not change profit for the year.	High	Require profit for the year to remain unchanged in all pure presentation reclassifications. Separately investigate any recognition or measurement correction.
+H12	Implementation dependency conflict	Step 3 requires monthly dual-basis capture from January 2027, but Steps 1 and 2 allow the classification policy and ERP mapping to remain incomplete until 31 March 2027.	High	Establish an approved provisional mapping and subsequent validation process, or obtain approval for revised milestones in both documents.
+
+Relevant evidence appears in the manual's classification, reconciliation, MPM, cash flow and quarterly reporting sections. 
+ifrs18-manual.md
+ ifrs18-manual.md
+ ifrs18-manual.md
+ ifrs18-manual.md
+
+The classification hierarchy, MPM change requirements and EBITDA definition were checked against IFRS 18.B29, 118(b), 124–125. 
+
+FAR Online+2
+
+For finding H08, the SECP confirms that listed companies generally have 30 days after the first and third quarters and 60 days after the second quarter to transmit quarterly statements. 
+
+SECP+1
+
+
+B. Medium-severity findings
+Ref.	Problem	Evidence and location	Severity	Suggested fix
+M01	Incorrect citation for interim-only MPMs	Step 13.4 attributes this requirement to IFRS 18.B119.	Medium	Replace this reference with IFRS 18.B120(a). B119 defines public communications.
+M02	Unsupported approval statement	The ownership section states that the internal control design was accepted on 15 December 2026.	Medium	Identify it as a proposed design unless documented approval exists.
+M03	Additional approval and timing requirements	Table 8 introduces specific deadlines and Table 6 allocates additional approvals not expressly established in the CFO paper.	Medium	Obtain approval for additional commitments and clearly differentiate existing requirements from proposed internal arrangements.
+M04	Incomplete nature-of-expense matrix	Table 16 provides placeholders for depreciation and employee benefits; the amortisation cell contains “software” instead of the amount 20.	Medium	Populate the known figures numerically and include a separate unresolved-allocation field. Do not invent allocations.
+M05	Reversals and employee benefit scope insufficiently explained	Step 8 does not provide clear instructions for impairment and inventory write-down reversals, or employee-related IFRS 2 amounts where applicable.	Medium	Expand the extraction instructions using IFRS 18.83(a)(iii)–(v).
+M06	Inadequate cash equivalents assessment	Step 11.4 refers only to the existing accounting policy and IAS 7.46.	Medium	Apply IAS 7.6–7, including original maturity, liquidity, convertibility and insignificant risk of changes in value.
+M07	Cash flow restatement described as optional judgement	Step 12.5 treats comparative cash flow restatement as a practical judgement.	Medium	Explain that retrospective application follows IFRS 18.C2, IAS 7.64 and the relevant comparative requirements. The implementation method is the judgement, not whether comparatives are restated.
+M08	Incomplete annual adoption disclosures	Step 11.3 acknowledges that the full IAS 8.28 requirements were not checked.	Medium	Review the complete IAS 8 text and include all applicable disclosures other than the specific exemption in IFRS 18.C2.
+M09	Incomplete review of other financial statements	Step 11 addresses the balance sheet and OCI but omits the statement of changes in equity and the assessment of whether a third balance sheet is required.	Medium	Include applicability checks under IFRS 18.37–40, 104 and 107–110.
+M10	MPM model note lacks explicit comparative instructions	Table 19 provides only one year, while Table 25 illustrates interim figures without separately showing current and comparative periods.	Medium	Provide current-period and comparative-period fields for each applicable MPM disclosure.
+M11	Adjusted EPS instructions are incomplete	Step 10.5 cites IAS 33.73B and 73C(a), (c), but omits 73C(b) and (d).	Medium	Explain the weighted-average share denominator and the required MPM disclosures when an MPM is used as the numerator.
+M12	No distinct annual reporting completion step	Step 16 concludes with the first quarterly report, although the manual's stated purpose includes the first complete annual IFRS 18 statements.	Medium	Add an annual completion and approval checkpoint covering FY2028 statements, restated FY2027 comparatives and final disclosures.
+M13	Levy guidance is oversimplified	Judgement J7 says minimum tax is partly a levy. ICAP's guidance provides alternative approaches and circumstances where the entire amount could be a levy.	Medium	Preserve J7 as an assumption, but instruct the team to examine the applicable tax regime and existing accounting policy before determining the split.
+M14	Source hierarchy not explicitly reflected in the procedure	The brief establishes IFRS 18 first, followed by SECP and ICAP. The manual does not provide a clear procedure for resolving conflicts.	Medium	Incorporate the brief's source hierarchy and require escalation of any inconsistent guidance.
+M15	First-year interim override expressed too broadly	Step 13.5 says IAS 34.10 applies again after the first annual statements.	Medium	Clarify that IFRS 18.C4 temporarily overrides the headings and subtotals requirements of IAS 34.10, not the entire paragraph.
+M16	MPM tax-rate replacement control missing	Step 10.3 uses the illustrative 25% assignment rate. Table 8 does not expressly require confirmation of the applicable tax rate for the vehicle disposal adjustment.	Medium	Require verification of the applicable transaction-specific tax effect under IFRS 18.B141 before publication.
+
+The underlying requirements were checked against IFRS 18.B84, B119–B120, 83, 103–107, B141 and the consequential amendments to IAS 33. 
+
+FAR Online+5
+
+C. Low-severity findings
+Ref.	Problem	Evidence and location	Severity	Suggested fix
+L01	Incorrect table cross-reference	Table 6, Step 9 refers to “Tables 17 and 17”.	Low	Change to Tables 17 and 18.
+L02	Incorrect final section order	“Could not verify” appears before References. The brief expressly requires it to be the last section.	Low	Move it after the reference list. This is editorially minor but mandatory for acceptance.
+L03	Incomplete glossary	Terms such as statutory rate, effective interest method, capitalised expenses, audit dry run and reversals are not adequately defined.	Low	Add definitions in plain language for all technical terms used in the manual.
+L04	Misleading table description	Table 2 refers to quarterly figures as equal quarters of FY2026, while other wording suggests that FY2027 quarterly figures do not exist yet. FY2027 Q1 has already ended as of 15 December 2026.	Low	State that FY2027 quarterly figures were not supplied, rather than that none exist.
+L05	Redundant financial illustrations	Covenant calculations are repeated in Tables 13, 17 and 18, with further repetition in the checklist.	Low	Retain the detailed primary workings and use cross-references elsewhere.
+L06	Cash equivalents glossary lacks essential criteria	The glossary describes cash equivalents simply as short-term balances treated as cash.	Low	Define them using IAS 7.6–7 instead of relying on IAS 7.46 alone.
+L07	Unnumbered worked table	Step 5.3 contains a subtotal calculation table that has no table number.	Low	Number it consistently or present it as a calculation block.
+L08	Incomplete cross-reference in Table 2	Tables 11–21 are collectively described as FY2027 comparative replacements, although some are covenant workings for a separate test period.	Low	Clearly separate annual, interim and covenant working tables.
+
+5. Consolidated findings
+High12
+
+Medium16
+
+Low8
+
+
+
+
+
+
+Total findings
+36
+
+
+Some findings overlap because the same technical issue affects several implementation steps. The severity ratings reflect the consequences for this assignment and its unusually demanding acceptance criteria, rather than the materiality of an actual financial statement misstatement.
+6. Independent citation verification
+I checked the cited requirements against accessible copies of the accounting standards and the original publications of IASB, ICAP and SECP.
+6.1 Accounting standards
+Citation in manual	Subject	Verification result
+IFRS 18.1, 4, C8	Scope and replacement of IAS 1	Correct
+IFRS 18.C1	Effective date	Correct
+IFRS 18.C2–C3	Retrospective application and annual reconciliation	Correct
+IFRS 18.C4–C6	Interim reporting and reconciliations	Correct, subject to clarification in M15
+IFRS 18.24, 118(e)	Additional profit-before-tax subtotal	Correct
+IFRS 18.41–43	Aggregation, disaggregation and labelling	Correct
+IFRS 18.B25–B26	Use of the label “Other”	Correct
+IFRS 18.47, 49, B30–B41	Five categories and main business activities	Correct
+IFRS 18.52, B42	Operating category	Correct
+IFRS 18.53–56, B39, B43–B47	Investing category	Correct for Saher
+IFRS 18.B48–B49	Operating classification of disposal gains and expenses	Correct
+IFRS 18.59–61, B51–B54	Financing category and interest	Correct, but decision table incomplete
+IFRS 18.B65, B67–B68	Foreign exchange differences	Correct
+IFRS 18.67–68	Income taxes and discontinued operations	Correct references; incorrect decision sequence
+IFRS 18.69–74	Mandatory subtotals	Correct
+IFRS 18.78, 82–83	Function and nature expense disclosures	Correct
+IFRS 18.B84(b)	Capitalised amounts	Correct
+IFRS 18.86, 88–89	Comprehensive income	Correct
+IFRS 18.103	Statement of financial position	Correct
+IFRS 18.117–120	Definition and identification of MPMs	Correct, subject to full assessment of public communications
+IFRS 18.118(b)	EBITDA-related subtotal	Correct
+IFRS 18.121–123	MPM disclosures	Correct, implementation instructions need improvement
+IFRS 18.124–125	Changes to MPMs	Incomplete application
+IFRS 18.B119	Definition of public communications	Correct
+IFRS 18.B119	Interim-only MPMs	Incorrect — use B120(a)
+IFRS 18.B141(a)	Tax effect of MPM adjustment	Correct, subject to applicable statutory tax rate
+IAS 7.18(b), 20	Operating profit as indirect-method starting point	Correct
+IAS 7.31	Separate presentation of interest and dividends	Correct
+IAS 7.33A	Dividends paid as financing	Correct
+IAS 7.34A(a)–(b)	Interest and dividends classification	Correct
+IAS 7.35	Income tax cash flows	Correct
+IAS 7.46	Cash equivalents policy disclosure	Correct but insufficient for eligibility assessment
+IAS 7.64	Effective date of amendments	Correct
+IAS 8.28(f)	Quantitative disclosure exemption	Correct
+IAS 33.73B–73C	Additional EPS measures	Correct references but incomplete instructions
+IAS 34.8, 10	Condensed interim statements	Correct
+IAS 34.16A(m)	Interim MPM disclosures	Correct
+IAS 34.20(b)	Quarterly and cumulative comparative periods	Correct
+IAS 34.61	IFRS 18 interim transition	Correct
+
+The principal technical source is the IASB's April 2024 issued standard, including Appendix D containing consequential amendments to other accounting standards.
+
+Accessible source documents:
+
+IFRS 18 — Complete April 2024 standard, including amendments (180-page PDF)
+
+IFRS 18 — IFRS Foundation official standard page
+
+IAS 8 — Complete paragraph 28 and related requirements
+
+The complete IAS 8.28 disclosure requirements are accessible, so the corresponding verification limitation in the draft can now be addressed. 
+
+Required IFRS Standards+1
+
+6.2 Pakistan-specific and other references
+Source	Verification	Remarks
+SECP S.R.O. 2444(I)/2025, p. 1	Verified	Notification number, date of 12 December 2025, effective date and restriction on IFRS 19 confirmed.  SECP
+ICAP Annual Report 2025, pp. 162–163	Verified	Recommendation and Council approval in August 2025 confirmed from the original pages.  ICAP+1
+ICAP May 2024 Guidance, p. 5	Verified	Minimum-tax accounting guidance exists, but the manual should explain its alternative approaches.  icap.net.pk
+ICAP May 2024 Guidance, p. 8	Verified	Supports accounting for final taxes covered by the guidance as levies.  icap.net.pk
+ICAP May 2024 Guidance, p. 9	Verified	Discusses WPPF and WWF calculations but does not prescribe their IFRS 18 category.  icap.net.pk
+IASB/ED/2026/2, pp. 9 and 11	Verified	Genuine December 2026 exposure draft. Proposed paragraphs 67A and B59A are correctly referenced. It is not yet a mandatory requirement.  IFRS Foundation+1
+CFO paper GitHub reference	Partially verified	Repository is accessible. A direct file link and version-specific commit reference would provide better traceability.
+
+No fabricated external publication or S.R.O. number was identified among the sources checked.
+
+In particular, the December 2026 exposure draft is genuine and was correctly distinguished from an issued mandatory amendment.
+7. Verification of financial calculations
+All the principal annual calculations in the manual agree with the attached CFO paper.
+
+All financial amounts are in Rs million.
+Particulars	CFO paper	Manual	Recalculated	Result
+Revenue	18,000	18,000	18,000	
+Gross profit	3,600	3,600	3,600	
+IAS 1 operating profit	1,845	1,845	1,845	
+IFRS 18 operating profit	1,665	1,665	1,665	
+Investing category	255	255	255	
+Financing category	(410)	(410)	(410)	
+Profit before financing and income taxes	1,920	1,920	1,920	
+Profit before taxation	1,510	1,510	1,510	
+Profit after taxation	1,060	1,060	1,060	
+Current EBITDA	2,145	2,145	2,145	
+Revised EBITDA	1,965	1,965	1,965	
+Adjusted profit after tax	1,037.5	1,037.5	1,037.5	
+Current covenant cover	5.23×	5.23×	5.23×	
+Revised covenant cover	4.79×	4.79×	4.79×	
+Current covenant headroom	505	505	505	
+Revised covenant headroom	325	325	325	
+
+Impact of IFRS 18 on reported performance
+
+IAS 1
+
+IFRS 18
+
+Operating profit
+
+
+1,845
+
+
+
+1,665
+
+
+EBITDA
+
+
+2,145
+
+
+
+1,965
+
+
+Profit before taxation
+
+
+1,510
+
+
+
+1,510
+
+
+Profit after taxation
+
+
+1,060
+
+
+
+1,060
+
+
+FY2026 illustrative figures. Assumes no change to tax classification under J7.
+Cash flow calculations
+Movement between cash flow categories
+
+Net impact on cash
+
+Nil
+
+
+The annual cash flow movements and quarterly proxy calculations are arithmetically correct. My objection to the quarterly figures concerns their authorisation and representativeness, not their arithmetic.
+8. Issues requiring correction in the CFO paper as well
+The brief specifically prohibits correcting the manual independently when an underlying error exists in the CFO paper. Accordingly, the following matters should be resolved in both documents, with your approval.
+Issue	CFO paper location	Required action
+Legacy EBITDA automatically described as an MPM	Section 4.3	Make classification conditional on satisfying IFRS 18.117, including relevant public communications.
+Adjusted EPS requirements incomplete	Section 4.3	Include IAS 33.73C(b) and (d).
+Changes to MPMs insufficiently covered	Section 4.3	Include additions, cessations and changes in tax-effect methodology.
+Minimum-tax treatment oversimplified	Judgement J7	Clarify the alternatives available under ICAP's guidance.
+Dual-basis implementation timing conflict	Recommendations 1 and 2	Resolve the January commencement versus March mapping completion dates.
+Insufficient detail regarding pre-adoption disclosures	Section 3 and recommendations	Consider the applicable IAS 8.30–31 disclosures about issued standards not yet applied in FY2027.
+
+These matters should be treated as coordinated corrections, not as permission to change the agreed figures or classifications independently.
+9. Word count and format compliance
+Requirement	Actual result
+Required length	3,000–4,500 words
+Calculated prose word count	Approximately 4,300–4,400 words
+Numbered implementation steps	16
+Numbered tables	27
+Checklist	Present
+Glossary	Present
+Reference list	Present
+Could not verify section	Present but incorrectly positioned
+Markdown format	Correct
+
+The word count excludes tables, the reference list and standalone Markdown formatting markers. Different word-counting software may produce slightly different totals.
+
+There is limited room for additional content. Necessary technical improvements should therefore be accompanied by removing duplicated explanations.
+10. Remaining verification limitations
+The following matters prevent an unconditional certification that every requirement and citation has been satisfied:
+- The original sources/saher-facts.md and private source folder were not separately attached to this review. The mapping and figures were therefore checked against the supplied CFO paper.
+- The IFRS Foundation's full-text standard page required subscription access. I used an accessible copy of the IASB's issued April 2024 standard and corroborating standard texts.
+- The official SECP notification text was accessible, but its online page-image retrieval failed. Its extracted notification text was checked directly.
+- Approval of newly introduced figures, internal control designs and additional deadlines could not be established from the three attachments.
+- Actual tax computations, loan agreement terms, FY2027 financial figures and detailed cost-centre allocations remain unavailable.
+- The citation review covers the principal cited paragraph groups and accessible publications. It is not a certification that every individual citation occurrence is error-free.
+11. Final recommendation — priority correction checklist
+I recommend resolving the findings in the following order before submitting the manual or preparing the presentation deck.
+Pre-submission checklist
+
+0 of 10
+
+
+[ ] Obtain approval for coordinated corrections to the CFO paper.
+[ ] Resolve the 12 high-severity findings.
+[ ] Correct the classification decision tree and reconciliation templates.
+[ ] Complete MPM, EBITDA and nature-of-expense procedures.
+[ ] Correct the citations and complete IAS 8 disclosure requirements.
+[ ] Resolve the remaining medium- and low-severity findings.
+[ ] Cross-check the original Saher facts and confirm additional assumptions.
+[ ] Repeat all six pass-or-fail checks.
+[ ] Regrade all five areas against the 9.5/10 threshold.
+[ ] Finalise the manual before transferring figures to the deck.
+
+Final verdict: The draft needs targeted corrections rather than wholesale rewriting. Its financial calculations, core IFRS 18 classifications, document structure and transition dates are strong. The principal weaknesses lie in technical completeness, implementation controls, consistency of assumptions and precise compliance with the assignment brief.
