@@ -1,0 +1,47 @@
+FOUR-PART BRIEF: OUTPUT 2, THE MANUAL
+
+OUTCOME
+A step-by-step transition manual that Saher's finance team can follow to adopt IFRS 18. It contains:
+- a transition timetable;
+- a table mapping each line item of the statement of profit or loss to its IFRS 18 category;
+- worked steps for restating the comparative year and for preparing the new notes;
+- the cash flow statement changes;
+- what changes in the quarterly reports under IAS 34;
+- a checklist and a glossary.
+Done when: every pass-or-fail check below passes and every graded area is graded 9.5 or more out of 10.
+
+CONTEXT
+Reader: Saher's finance team, who prepare the annual and quarterly financial statements.
+Why it matters: they must produce the first IFRS 18 statements and the restated comparative year on time and without errors.
+Must agree with: paper/ifrs18-paper.md (final version): the same figures, terms, categories and cited paragraphs. If you find an error in the paper, stop and tell me; do not change either file alone.
+Work from: the PDFs in _private/, sources/saher-facts.md and the final paper.
+Source that wins: the text of IFRS 18, including its amendments to IAS 7; then the SECP S.R.O.; then ICAP publications. Audit-firm guidance may only support these. If the standard is silent, say so, give the practical step and label it "judgement".
+
+FORMAT
+File: manual/ifrs18-manual.md, in Markdown. 3,000 to 4,500 words, not counting tables and the reference list.
+Structure: numbered steps, each saying who does it and by when; tables for the timetable, the line-item mapping and the cash flow changes; a tick-box checklist; a glossary.
+Citations: the same style as the paper, the same way throughout, and a reference list at the end (title, author or body, date, URL).
+Last section: "Could not verify", or "None".
+
+CONSTRAINTS
+- Cite a source I can open, with a paragraph or page, for every statement about IFRS 18, IAS 7, SECP or ICAP. Never invent a source, a quote, an S.R.O. number or a paragraph number. If you cannot find a source, say so.
+- Saher Distributors Limited is fictional. Use only the figures I give you.
+- You may decide alone: the order of steps, wording and table layout.
+- Ask me first before: using any figure, term or classification that differs from the paper; setting any timetable date that the standard or SECP does not fix; adding any step that needs a CFO decision.
+
+PASS-OR-FAIL CHECKS
+1. Every figure, term, category and cited paragraph agrees with paper/ifrs18-paper.md.
+2. Every statement about IFRS 18, IAS 7, SECP or ICAP has a citation with a paragraph or page.
+3. The mapping table covers every line item and every component in sources/saher-facts.md, once each, and its totals agree with the paper.
+4. The timetable covers the restated comparative year, the first IFRS 18 annual period and each quarterly report in that period, with dates that agree with the paper.
+5. The cash flow section covers the starting point of the indirect method and where interest paid, interest received, dividends received and dividends paid go, using Saher's figures.
+6. The word count is 3,000 to 4,500, and the checklist, glossary, reference list and "Could not verify" section are present.
+
+GRADED AREAS (what a 10 means)
+1. Usability: a team member can carry out every step without asking anyone.
+2. Consistency with the paper: no difference in figures, terms, categories or cited paragraphs.
+3. Completeness: every item in the Outcome is covered, with worked figures wherever figures apply.
+4. Citations: every required citation is present and pinpointed, mainly primary sources, one style, and the reference list is complete.
+5. Clarity: plain language, and every technical term is in the glossary.
+
+Before you write: confirm you have read this brief, the final paper and the files, and ask me any questions. Do not start the draft until I say go.
